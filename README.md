@@ -29,7 +29,7 @@
 
 ## Поддержка
 
-[Discord](https://discord.gg/B9T9qVhcxh) поддержки проекта.
+[Discord](https://discord.gg/NEmnN7yfUh) поддержки проекта.
 
 ## Лицензия
 
