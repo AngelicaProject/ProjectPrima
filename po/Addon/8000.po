@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: タイプ10
@@ -706,7 +706,7 @@ msgstr "Расшифровка"
 #. ja: <sheet Item $n1 0>を解読します。<br>よろしいですか？
 #. de: <capitalize><noun-de Item 2 $n1 1 4 1></capitalize> entziffern?
 #. fr: Déchiffrer <noun-fr Item 2 $n1 1 1> ?
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Decipher":"b8ba44d25c99"}
 msgctxt "Addon:8101:0:0"
 msgid "Decipher <noun-en Item 2 $n1 1 1>?"
@@ -2188,7 +2188,7 @@ msgstr "Поручения"
 #. de: <num $n2> <if ($n1 == 1)><noun-de BNpcName 5 $n1 1 4 1><else><noun-de BNpcName 5 $n1 2 4 1></if> besiegen
 #. fr: Vaincre <num $n2> <noun-fr BNpcName 12 $n1 $n2 1>
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
-#. macro: <noun-en BNpcName 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:8338:0:0"
 msgid "Defeat <num $n2> <noun-en BNpcName 3 $n1 2 1>."
 msgstr "Победить противников «<noun-en BNpcName 3 $n1 2 1>» (<num $n2>)."
@@ -2196,7 +2196,7 @@ msgstr "Победить противников «<noun-en BNpcName 3 $n1 2 1>»
 #. ja: 「<sheet PlaceName $n2 0>」の<sheet ObjStr $n1 0>を討伐する
 #. de: <capitalize><noun-de BNpcName 2 $n1 1 4 1></capitalize> <sheet PlaceName $n2 8 2> besiegen
 #. fr: Vaincre <noun-fr BNpcName 2 $n1 1 1>
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:8339:0:0"
 msgid "Defeat <noun-en BNpcName 2 $n1 1 1>."
 msgstr "Победить противника «<noun-en BNpcName 3 $n1 1 1>»."
@@ -2223,10 +2223,10 @@ msgstr "Завершить поручение гильдии «<sheet Leve $n1 0
 #. de: <sheet PlaceName $n1 0><if $n2> <sheet PlaceName $n2 0></if>
 #. fr: <capitalize><sheet PlaceName $n1 0></capitalize><if $n2> - <capitalize><sheet PlaceName $n2 0></capitalize></if>
 #. macro: <title-case><noun-en PlaceName 2 $n1 2 1><if $n2> - <title-case><noun-en PlaceName 2 $n2 2 1></title-case></if></title-case> — the content with every word capitalized (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if $n2> - <title-case><noun-en PlaceName 2 $n2 2 1></title-case></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <title-case><noun-en PlaceName 2 $n2 2 1></title-case> — the content with every word capitalized (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en PlaceName 2 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 2, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en PlaceName 2 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 2, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:8342:0:0"
 msgid "<title-case><noun-en PlaceName 2 $n1 2 1><if $n2> - <title-case><noun-en PlaceName 2 $n2 2 1></title-case></if></title-case>"
 msgstr "<capitalize><sheet PlaceName $n1 0><if $n2> — <capitalize><sheet PlaceName $n2 0></capitalize></if></capitalize>"
@@ -2242,7 +2242,7 @@ msgstr "Получена атма"
 #. de: <sheet PlaceName $n1 0>
 #. fr: <capitalize><sheet PlaceName $n1 0></capitalize>
 #. macro: <title-case><noun-en PlaceName 2 $n1 2 1></title-case> — the content with every word capitalized (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:8345:0:0"
 msgid "<title-case><noun-en PlaceName 2 $n1 2 1></title-case>"
 msgstr "<capitalize><sheet PlaceName $n1 0></capitalize>"
@@ -3344,7 +3344,7 @@ msgstr "Убрать место назначения"
 #. ja: お気に入り登録<switch $n2><case>（ワンタイムパスワード特典無料枠）<case>（<if ($gn78 == 99)>PlayStation®Plus特典無料枠）<else>他プラットフォーム特典枠）</if><case>（<if ($gn75 == 7)>Nintendo Switch Online特典無料枠）<else>他プラットフォーム特典枠）</if><case></switch>されている<sheet PlaceName "<sheet Aetheryte $n1 8>" 0>の登録を解除します。<br>よろしいですか？
 #. de: <sheet PlaceName "<sheet Aetheryte $n1 8>" 0> als kostenlosen Favoriten <switch $n2><case>(durch Einmalpasswort)<case>(durch PlayStation®Plus)<case>(durch Nintendo Switch Online)<case></switch> entfernen?
 #. fr: Retirer le favori<switch $n2><case> gratuit (Identificateur)<case><if ($gn78 == 99)> gratuit (PlayStation®Plus)<else> gratuit (autre plateforme)</if><case><if ($gn75 == 7)> gratuit (Nintendo Switch Online)<else> gratuit (autre plateforme)</if><case></switch><nbsp>: <sheet PlaceName "<sheet Aetheryte $n1 8>" 0><nbsp>?
-#. macro: <noun-en PlaceName 2 "<sheet Aetheryte $n1 8>" 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = text with macros, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en PlaceName 2 "<sheet Aetheryte $n1 8>" 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = text with macros, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <sheet Aetheryte $n1 8> — a value from a game data sheet, such as a name; sheet = Aetheryte, row = number parameter 1, column = 8 (game data: keep it; it may move or repeat)
 #. macro: <switch $n2><case>security token free<case><if ($gn78 == 99)>PlayStation®Plus free<else>platform-based free</if><case><if ($gn75 == 7)>Nintendo Switch Online fr… — shows the case whose position equals the value: the first <case> for 1, the second for 2, …; value = number parameter 2 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($gn78 == 99)>PlayStation®Plus free<else>platform-based free</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 78 == 99 (condition: may be reworded, restructured, added, or dropped)
@@ -4162,7 +4162,7 @@ msgstr "Не удалось получить данные."
 #. ja: <sheet PlaceName "<sheet Aetheryte $n1 8>" 0>のお気に入り登録を解除します。よろしいですか？<br><ui-color 506><ui-edge-color 507>※<if ($gn78 == 99)>PlayStation®Plus特典および、<br>　他プラットフォーム特典の無料枠を使用中<else><if ($gn75 == 7)>Nintendo Switch Online特典および、<br>　他プラットフォーム特典の無料枠を使用中<else>他プラットフォーム特典の無料枠を2件使用中</if></if></ui-edge-color></ui-color>
 #. de: <sheet PlaceName "<sheet Aetheryte $n1 8>" 0> als kostenlosen Favoriten entfernen? <ui-color 506><ui-edge-color 507>Deine kostenlosen Favoriten <if ($gn78 == 99)>durch PlayStation®Plus und durch die Plattform<else><if ($gn75 == 7)>durch Nintendo Switch Online durch die Plattform<else>durch zwei Plattformen</if></if> sind momentan in Gebrauch.</ui-edge-color></ui-color>
 #. fr: Retirer le favori gratuit<nbsp>?<br><ui-color 506><ui-edge-color 507>Deux favoris gratuits sont ac<shy>tu<shy>el<shy>le<shy>ment enregistrés (<if ($gn78 == 99)>PlayStation®Plus et autre plateforme<else><if ($gn75 == 7)>Nintendo Switch Online et autre plateforme<else>autre plateforme</if></if>).</ui-edge-color></ui-color>
-#. macro: <noun-en PlaceName 2 "<sheet Aetheryte $n1 8>" 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = text with macros, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en PlaceName 2 "<sheet Aetheryte $n1 8>" 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = text with macros, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <sheet Aetheryte $n1 8> — a value from a game data sheet, such as a name; sheet = Aetheryte, row = number parameter 1, column = 8 (game data: keep it; it may move or repeat)
 #. macro: <br> — a line break (may be added or dropped)
 #. macro: <ui-color 506> — text color from the UIColor sheet; </ui-color> restores the previous color; color = 506 (formatting: may be added, dropped, or moved; close what you open, as the source does)
@@ -4268,7 +4268,7 @@ msgstr "<if ($n1 > 0)><capitalize><if $n1><if ($n1 <= 10)><switch $n1><case>од
 #. ja: 「<sheet Item $n1 0>」を<br>ホイールスタンドに設置します。<br>よろしいですか？
 #. de: <capitalize><noun-de Item 2 $n1 1 4 1></capitalize> wirklich in den Ätherrad-Ständer einsetzen?
 #. fr: Installer <noun-fr Item 2 $n1 1 1><nbsp>?
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Place":"de4ca82c7d5d"}
 msgctxt "Addon:8642:0:0"
 msgid "Place <noun-en Item 2 $n1 1 1> on the wheel stand?"
@@ -4277,7 +4277,7 @@ msgstr "Установить предмет «<noun-en Item 3 $n1 1 1>» на п
 #. ja: ホイールスロット<num $n1>から<br>「<sheet Item $n2 0>」を<br>獲得します。よろしいですか？
 #. de: <capitalize><noun-de Item 2 $n2 1 1 1></capitalize> aus Einschub <num $n1> entnehmen?
 #. fr: Récupérer <noun-fr Item 2 $n2 1 1> de la base <num $n1><nbsp>?
-#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if $n1><if ($n1 <= 10)><switch $n1><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><else><num $n1><… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 <= 10)><switch $n1><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><else><num $n1></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 <= 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <switch $n1><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch> — shows the case whose position equals the value: the first <case> for 1, the second for 2, …; value = number parameter 1 (condition: may be reworded, restructured, added, or dropped)
@@ -4289,7 +4289,7 @@ msgstr "Снять предмет «<noun-en Item 3 $n2 1 1>» из ячейки
 #. ja: ホイールスロット<num $n2>から<br>「<sheet Item $n1 0>」を<br>撤去します。本当によろしいですか？<br><ui-color 500><ui-edge-color 501>※撤去したホイールアイテムは消滅します。</ui-edge-color></ui-color>
 #. de: <capitalize><noun-de Item 2 $n1 1 1 1></capitalize> wird aus Einschub <num $n2> entfernt.<br><ui-color 500><ui-edge-color 501>Das Rad wird dabei zerstört.</ui-edge-color></ui-color>
 #. fr: Si vous retirez <noun-fr Item 2 $n1 1 1> de la base <num $n2> maintenant, il sera définitivement perdu. Voulez-vous continuer<nbsp>?
-#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if $n2><if ($n2 <= 10)><switch $n2><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><else><num $n2><… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n2 <= 10)><switch $n2><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><else><num $n2></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 <= 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <switch $n2><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch> — shows the case whose position equals the value: the first <case> for 1, the second for 2, …; value = number parameter 2 (condition: may be reworded, restructured, added, or dropped)
@@ -4322,7 +4322,7 @@ msgstr "Конверт."
 #. ja: 「<sheet Item $n1 0>」を<br>カンパニーアクション「<sheet CompanyAction $n2 0>」に<br>変換します。よろしいですか？
 #. de: <capitalize><noun-de Item 2 $n1 1 4 1></capitalize> gegen das Ge<shy>sell<shy>schaftskommando <sheet CompanyAction $n2 0> eintauschen?
 #. fr: Convertir <noun-fr Item 2 $n1 1 1> en bienfait de compagnie “<sheet CompanyAction $n2 0>” ?
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <sheet CompanyAction $n2 0> — a value from a game data sheet, such as a name; sheet = CompanyAction, row = number parameter 2, column = 0 (game data: keep it; it may move or repeat)
 msgctxt "Addon:8648:0:0"
 msgid "Convert <noun-en Item 2 $n1 1 1> into the company action “<sheet CompanyAction $n2 0>”?"
@@ -5731,9 +5731,9 @@ msgstr "Нет предметов для обмена."
 #. de: <capitalize><noun-de Item 1 $n1 $n4 1 1></capitalize> in <noun-de Item 1 $n2 $n3 1 1> umtauschen?
 #. fr: Échanger <if ($n4 == 1)><noun-fr Item 1 $n1 1 1><else><num $n4> <noun-fr Item 12 $n1 2 1></if> contre <if ($n3 == 1)><noun-fr Item 1 $n2 1 1><else><num $n3> <noun-fr Item 12 $n2 2 1></if><nbsp>?
 #. macro: <num $n4> — a number; value = number parameter 4 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 $n4 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 4, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 $n4 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 4, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <num $n3> — a number; value = number parameter 3 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n2 $n3 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = number parameter 3, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n2 $n3 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = number parameter 3, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:8894:0:0"
 msgid "Trade <num $n4> <noun-en Item 3 $n1 $n4 1> for <num $n3> <noun-en Item 3 $n2 $n3 1>?"
 msgstr "Обменять предмет «<noun-en Item 3 $n1 $n4 1>» (<num $n4> шт.) на предмет «<noun-en Item 3 $n2 $n3 1>» (<num $n3> шт.)?"
@@ -6095,7 +6095,7 @@ msgstr "Минимум <string $s1>: <num $n2>"
 #. ja: <sheet Item $n1 0>を1人につき<if ($n1 == 13357)>1樽<else>1枚</if><br>※参加メンバー全員所持が必要です。
 #. de: Jeder Teilnehmer muss <if ($n1 == 13357)>einen Erdseim-Behälter<else>einen Erdseim-Orderschein</if> besitzen.
 #. fr: Tous les par<shy>ti<shy>ci<shy>pants doivent remettre <noun-fr Item 1 $n1 1 1>.
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:8944:0:0"
 msgid "All mission participants must submit <noun-en Item 1 $n1 1 1>."
 msgstr "Все участники задания должны сдать предмет «<noun-en Item 3 $n1 1 1>»."
@@ -6189,9 +6189,9 @@ msgstr "Нет предметов для обмена."
 #. ja: <sheet Item $n1 0>を<br><sheet Item $n2 0>×<num $n3>と<br>交換しますか？
 #. de: <capitalize><noun-de Item 1 $n1 1 4 1></capitalize> in <noun-de Item 1 $n2 $n3 4 1> umtauschen?
 #. fr: Échanger <noun-fr Item 2 $n1 1 1> contre <kilo $n3 "<nbsp>"> <noun-fr Item 12 $n2 $n3 1><nbsp>?
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <num $n3> — a number; value = number parameter 3 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n2 $n3 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = number parameter 3, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n2 $n3 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = number parameter 3, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:8956:0:0"
 msgid "Trade <noun-en Item 1 $n1 1 1> for <num $n3> <noun-en Item 3 $n2 $n3 1>?"
 msgstr "Обменять предмет «<noun-en Item 3 $n1 1 1>» на предмет «<noun-en Item 3 $n2 $n3 1>» (<num $n3> шт.)?"

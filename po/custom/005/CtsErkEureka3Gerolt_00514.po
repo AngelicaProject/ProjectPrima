@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: 来やがったな、冒険者。<br>テメェの探索に使えるモンを準備してンだから、<br>邪魔ンならねぇようにどっか行け、シッシッ。
@@ -370,7 +370,7 @@ msgstr "Чтобы улучшить оружие «Эврика», нужно з
 #. ja: ……おい、「<sheet Item $n1 0>」は、<br>テメェが装備してるじゃねぇか。<br>強化したいなら、装備から外して声をかけろ。
 #. de: He, mit <noun-de Item 3 $n1 1 3 1> ausgerüstet kann ich schlecht arbeiten. Leg deine Ausrüstung erst einmal ab, wenn du möchtest, dass ich an ihr bastele.
 #. fr: ... Comment tu veux qu'je bricole <noun-fr Item 4 $n1 1 1> si tu t'en sers<nbsp>? Pose ça d'abord, et après on pourra discuter<nbsp>!
-#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_GEROLT_000_130:1"
 msgid "That <noun-en Item 3 $n1 1 1> yer still holdin' in yer hot little hands? Oi, ye ought to know by now I can't work on a weapon yer currently wieldin'."
 msgstr "Ты всё ещё держишь <noun-en Item 3 $n1 1 1> в руках? Эй, ты же знаешь, что я не могу работать над оружием, которым ты сейчас пользуешься."
@@ -379,7 +379,7 @@ msgstr "Ты всё ещё держишь <noun-en Item 3 $n1 1 1> в руках
 #. de: Du willst, dass ich deine Waffe verstärke? Dann lass mal sehen ob du überhaupt alle Materialien mitgebracht hast.
 #. fr: Tu veux que je renforce <noun-fr Item 4 $n1 1 1><nbsp>? Ça roule, ma poule<nbsp>! Fais voir un peu tout ce que tu m'as rapporté...
 #. macro: <capitalize><noun-en Item 1 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_GEROLT_000_140:1"
 msgid "<capitalize><noun-en Item 1 $n1 1 1></capitalize>, ye say? All right. Let's see the rest o' the requisite materials then, aye?"
 msgstr "Значит, <capitalize><noun-en Item 3 $n1 1 1></capitalize>? Ладно. А теперь покажи, какие ещё материалы <if $gn4>принесла<else>принёс</if>."
@@ -388,12 +388,12 @@ msgstr "Значит, <capitalize><noun-en Item 3 $n1 1 1></capitalize>? Лад�
 #. de: Hmm, scheint, als ob du nicht ausreichend <noun-de Item 5 24124 2 4 1> mitgebracht hast. Um deine Waffe zu verstärken, benötige ich noch <num $n1> <noun-de Item 5 24124 $n1 4 1>.
 #. fr: ... Ah non, ça va pas l'faire. Si tu veux une dé<shy>mon<shy>stra<shy>tion de ma nouvelle technique de forge, va falloir que t'aboules <if ($n1 <= 1)>un <noun-fr Item 12 24124 1 1><else>au moins <num $n1> <noun-fr Item 12 24124 2 1></if> de plus. Allez hop, retourne au turbin<nbsp>!
 #. macro: <if ($n1 == 1)><noun-en Item 1 24124 1 1><else><if $n1><if ($n1 <= 10)><switch $n1><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>ei… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 == 1 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 1 24124 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = 24124, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 24124 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = 24124, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if $n1><if ($n1 <= 10)><switch $n1><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><else><num $n1><… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 <= 10)><switch $n1><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><else><num $n1></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 <= 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <switch $n1><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch> — shows the case whose position equals the value: the first <case> for 1, the second for 2, …; value = number parameter 1 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <num $n1> — a number; value = number parameter 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_GEROLT_000_150:1"
 msgid "Bah, that won't do. Yer short <if ($n1 == 1)><noun-en Item 1 24124 1 1><else><if $n1><if ($n1 <= 10)><switch $n1><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><else><num $n1></if><else><num $n1></if> <noun-en Item 3 24124 2 1></if> by the look of it."
 msgstr "Этого не хватит. Судя по всему, тебе не хватает <if ($n1 == 1)><noun-en Item 3 24124 1 1><else><if $n1><if ($n1 <= 10)><switch $n1><case>одного<case>двух<case>трёх<case>четырёх<case>пяти<case>шести<case>семи<case>восьми<case>девяти<case>десяти</switch><else><num $n1></if><else><num $n1></if> <noun-en Item 3 24124 2 1></if>."
@@ -401,8 +401,8 @@ msgstr "Этого не хватит. Судя по всему, тебе не х
 #. ja: 「<sheet Item $n1 0>」の強化には、<br>「<sheet Item 24124 0>」が規定数、必要になります。
 #. de: Um <noun-de Item 2 $n1 1 4 1> zu verstärken, wird eine bestimmte Menge an <noun-de Item 5 24124 2 3 1> benötigt.
 #. fr: Pour renforcer votre <noun-fr Item 12 $n1 1 1>, vous aurez besoin du nombre <noun-fr Item 8 24124 2 1> demandé par Gerolt.
-#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_151:1"
 msgid "You do not have the required <noun-en Item 3 24124 2 1> to augment <noun-en Item 2 $n1 1 1>."
 msgstr "У вас нет нужного количества предметов <noun-en Item 3 24124 2 1>, чтобы улучшить <noun-en Item 3 $n1 1 1>."
@@ -410,7 +410,7 @@ msgstr "У вас нет нужного количества предметов 
 #. ja: また、強化段階によっては、<br>「<sheet Item 24124 0>」とは異なるアイテムも使用します。<br>プレイヤー同士で情報交換をして、探してみましょう！
 #. de: Außerdem solltest du bedenken, dass je nach Entwicklungsstufe deiner Waffe und ihres Typs du neben <noun-de Item 5 24124 2 3 1> auch noch andere Materialien benötigst. Du solltest dich also mit Gleichgesinnten austauschen, um herauszufinden, was du benötigst und wo du es findest.
 #. fr: Par ailleurs, selon le niveau d'amélioration de votre arme Eurêka, il se peut que vous deviez lui fournir un ingrédient sup<shy>plé<shy>men<shy>tai<shy>re. Discutez avec les autres joueurs qui ont foulé le sol d'Eurêka Pyros afin d'en apprendre plus sur ce composant mystérieux<nbsp>!
-#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_152:1"
 msgid "Moreover, when augmenting your weapon, you may need to procure something other than <noun-en Item 3 24124 2 1>. Speak with other players and share information to discover how to proceed!"
 msgstr "Кроме того, для улучшения оружия могут понадобиться предметы помимо <noun-en Item 3 24124 2 1>. Обсудите это с другими игроками и вместе выясните, что делать дальше!"
@@ -418,7 +418,7 @@ msgstr "Кроме того, для улучшения оружия могут �
 #. ja: ……「<sheet Item 24124 0>」は十分だ。<br>だが、これ以上の強化には、何かもうひとつ要素がほしい。<br>テメェの手持ちにはねぇから、もっとよく探してこい！
 #. de: Du hast ausreichend <noun-de Item 5 24124 2 4 1>, um deine Waffe zu verstärken, aber es fehlt etwas, um sie weiter zu verbessern. Du musst nach diesem Bestandteil weiter Ausschau halten.
 #. fr: ... Ah, c'est ballot. C'est bon pour les cristaux, mais il te manque encore un truc...
-#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_GEROLT_000_160:1"
 msgid "Well, that's a shame. Ye've got plenty o' <noun-en Item 3 24124 2 1>, aye, but that alone won't suffice for this work."
 msgstr "Жаль. <noun-en Item 3 24124 2 1> у тебя хоть отбавляй, да только этого для работы недостаточно."
@@ -426,8 +426,8 @@ msgstr "Жаль. <noun-en Item 3 24124 2 1> у тебя хоть отбавля
 #. ja: 「<sheet Item $n1 0>」の強化には、<br>「<sheet Item 24124 0>」の他にも、<br>特定のアイテムが必要となります。
 #. de: Um <noun-de Item 3 $n1 1 4 1> weiter zu verstärken, benötigst du außer <noun-de Item 5 24124 2 4 1> noch eine besondere Komponente.
 #. fr: Pour renforcer votre <noun-fr Item 12 $n1 1 1>, vous aurez besoin d'un dernier ingrédient en plus <noun-fr Item 9 24124 2 1>.
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_161:1"
 msgid "To augment <noun-en Item 2 $n1 1 1>, you will need to procure something other than <noun-en Item 3 24124 2 1>. Speak with other players and share information to discover how to proceed!"
 msgstr "Чтобы улучшить <noun-en Item 3 $n1 1 1>, понадобится ещё кое-что помимо <noun-en Item 3 24124 2 1>. Обсудите это с другими игроками и вместе выясните, что делать дальше!"
@@ -436,7 +436,7 @@ msgstr "Чтобы улучшить <noun-en Item 3 $n1 1 1>, понадобит
 #. de: Hmmm, <noun-de Item 2 $n1 1 4 1>. Damit lassen sich deine Waffen verstärken, aber die Menge reicht nicht aus. Keine Ahnung, wo du das Zeug auftreibst, aber ich brauche noch <if ($n2 == 1)><noun-de Item 1 $n1 1 4 1><else><num $n2> <noun-de Item 5 $n1 2 4 1></if>.
 #. fr: ... Ah ouais, ce matériau devrait se prêter à ma nouvelle technique de forge... Mais il m'en faut plus. Ramène-m'en encore <num $n2> et on sera bons<nbsp>!
 #. macro: <capitalize><noun-en Item 3 $n1 2 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <capitalize><if $n2><if ($n2 <= 10)><switch $n2><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><els… — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if $n2><if ($n2 <= 10)><switch $n2><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><else><num $n2><… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n2 <= 10)><switch $n2><case>one<case>two<case>three<case>four<case>five<case>six<case>seven<case>eight<case>nine<case>ten</switch><else><num $n2></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 <= 10 (condition: may be reworded, restructured, added, or dropped)
@@ -449,8 +449,8 @@ msgstr "Ого, дай-ка посмотреть. <capitalize><noun-en Item 3 $n
 #. ja: 「<sheet Item $n1 0>」の強化には、<br>「<sheet Item $n2 0>」が、<br>規定数、必要になります。
 #. de: Um <noun-de Item 3 $n1 1 4 1> zu verstärken, wird eine bestimmte Anzahl an <noun-de Item 5 $n2 2 4 1> benötigt.
 #. fr: Pour renforcer votre <noun-fr Item 12 $n1 1 1>, vous aurez besoin du nombre <noun-fr Item 8 $n2 2 1> spécifié par Gerolt.
-#. macro: <noun-en Item 3 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_171:1"
 msgid "You do not have the required <noun-en Item 3 $n2 2 1> to augment <noun-en Item 2 $n1 1 1>."
 msgstr "У вас нет нужного количества предметов <noun-en Item 3 $n2 2 1>, чтобы улучшить <noun-en Item 3 $n1 1 1>."
@@ -459,7 +459,7 @@ msgstr "У вас нет нужного количества предметов 
 #. de: He, da fehlt noch <noun-de Item 3 $n1 1 4 1>! Die Verstärkung erfolgt im Set mit deiner Hauptwaffe. Überreich mir beides gemeinsam, bevor ich es mir anders überlege!
 #. fr: ... Attends, t'as pas <noun-fr Item 2 $n1 1 1> qui va avec cette épée<nbsp>? Comment dire... J'préfèrerais travailler sur la paire, c'est une question de principe. Faut pas faire les choses à moitié, tu piges<nbsp>?
 #. macro: <if $gn4>lass<else>lad</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 4 (1 when the player character is female, 0 when male) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_GEROLT_000_180:1"
 msgid "Bloody hells, <if $gn4>lass<else>lad</if>! Ye can't expect me to augment your blade without <noun-en Item 2 $n1 1 1> what goes with! They're a set, they are!"
 msgstr "Семь преисподних, <if $gn4>девушка<else>парень</if>! Как я улучшу твой клинок без <noun-en Item 3 $n1 1 1>? Они же идут парой!"
@@ -467,8 +467,8 @@ msgstr "Семь преисподних, <if $gn4>девушка<else>парен
 #. ja: 「<sheet Item $n1 0>」の強化には、<br>「<sheet Item $n2 0>」を、<br>所持している必要があります。
 #. de: Um <noun-de Item 3 $n1 1 4 1> zu verstärken, wird auch <noun-de Item 1 $n2 1 4 1> benötigt.
 #. fr: Pour renforcer votre <noun-fr Item 12 $n1 1 1>, vous devez également posséder <noun-fr Item 1 $n2 1 1>.
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_181:1"
 msgid "In order to augment <noun-en Item 2 $n1 1 1>, you must also possess <noun-en Item 2 $n2 1 1>."
 msgstr "Чтобы улучшить <noun-en Item 3 $n1 1 1>, у вас также должен быть <noun-en Item 3 $n2 1 1>."
@@ -477,7 +477,7 @@ msgstr "Чтобы улучшить <noun-en Item 3 $n1 1 1>, у вас такж
 #. de: Ist das dein Ernst? <capitalize><noun-de Item 6 $n1 1 4 1></capitalize> habe ich doch bereits verstärkt! Wenn du noch eine zweite Waffe brauchst, dann bring mir gefälligst eine, die ich noch nicht aufpoliert habe!
 #. fr: Attends une minute... Je t'ai déjà forgé <noun-fr Item 1 $n1 1 1>, ça te suffit pas<nbsp>? Un génie doit savoir se renouveler, alors tu choisis une autre arme, s'te plaît<nbsp>!
 #. macro: <if $gn4>lass<else>lad</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 4 (1 when the player character is female, 0 when male) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_GEROLT_000_190:1"
 msgid "Hah hah, very funny, <if $gn4>lass<else>lad</if>! We both know damn well ye've already got <noun-en Item 1 $n1 1 1>, and I ain't about to make another!"
 msgstr "Ха-ха, ну и шутки у тебя, <if $gn4>девушка<else>парень</if>! Мы оба знаем, что <noun-en Item 3 $n1 1 1> я уже улучшил. Второе такое же делать не стану!"
@@ -485,7 +485,7 @@ msgstr "Ха-ха, ну и шутки у тебя, <if $gn4>девушка<else>
 #. ja: 強化先である「<sheet Item $n1 0>」を、<br>すでに所持しているため、強化を実行できません。
 #. de: <capitalize><noun-de Item 2 $n1 1 1 1></capitalize> wurde bereits von Gerolt verstärkt. Eine weitere Verbesserung ist nicht möglich.
 #. fr: Vous ne pouvez pas renforcer cette arme car vous possédez déjà <noun-fr Item 1 $n1 1 1>, sa version améliorée.
-#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_191:1"
 msgid "You may not possess more than one <noun-en Item 3 $n1 1 1>."
 msgstr "У вас не может быть больше одного предмета «<noun-en Item 3 $n1 1 1>»."
@@ -598,8 +598,8 @@ msgstr "Вот это мы снова превзошли себя! Выжали 
 #. ja: 「<sheet Item $n1 0>」、<br>そして、「<sheet Item $n2 0>」だ！
 #. de: Einmal <noun-de Item 2 $n1 1 1 1> und dann noch <noun-de Item 2 $n2 1 4 1>. Tadaaa!
 #. fr: J'ai nommé<nbsp>: <noun-fr Item 2 $n1 1 1> et <noun-fr Item 2 $n2 1 1><nbsp>!
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_GEROLT_000_290:1"
 msgid "I give ye...<noun-en Item 2 $n1 1 1> an' <noun-en Item 2 $n2 1 1>!"
 msgstr "Встречай... <noun-en Item 3 $n1 1 1> и <noun-en Item 3 $n2 1 1>!"
@@ -607,7 +607,7 @@ msgstr "Встречай... <noun-en Item 3 $n1 1 1> и <noun-en Item 3 $n2 1 1>
 #. ja: 「<sheet Item $n1 0>」だ！
 #. de: Und hier hätten wir <noun-de Item 3 $n1 1 4 1>. Saubere Arbeit, würde ich sagen<nbsp>...
 #. fr: J'ai nommé<nbsp>: <noun-fr Item 2 $n1 1 1><nbsp>!
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_GEROLT_000_300:1"
 msgid "I give ye...<noun-en Item 2 $n1 1 1>!"
 msgstr "Встречай... <noun-en Item 3 $n1 1 1>!"
@@ -646,7 +646,7 @@ msgstr "Когда котёл наполнится испорченным эфи
 #. ja: 得られた「<sheet Item 24122 0>」を触媒にすれば、<br>この「<sheet EObj 2009647 0>」で、記憶を転写し能力を付与できる。<br>使用方法は書いておいたから、それを読んでテメェでやれ。
 #. de: <capitalize><noun-de Item 2 24122 2 4 1></capitalize> schmeißt du dann als Katalysatoren in <noun-de EObj 2 2009647 1 4 1>. Um die Mnemen zu implantieren und ihre Eigenschaften auf deine Waffe zu übertragen. Ich hab den ganzen Hokuspokus in ein Handbuch gekritzelt.
 #. fr: “À quoi bon<nbsp>?”, tu m'diras. C'est simple, ces cristaux feront office de catalyseurs pour transférer des savoirs vers tes armes. Tout l'matos nécessaire à l'opération est sur cette table, y compris la notice au cas où tu saurais pas t'en servir.
-#. macro: <noun-en Item 3 24122 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24122, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24122 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24122, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_GEROLT_000_314:1"
 msgid "Anyroad, once ye've got a stock o' <noun-en Item 3 24122 2 1>, ye can use them in conjunction with the mnemeworks to enhance yer weapon further. Comes with a manual, by the way, so if yer feelin' responsible, maybe take a look before ye get started."
 msgstr "Наберёшь побольше <noun-en Item 3 24122 2 1> — используй их вместе с установкой для менемов, чтобы ещё усилить оружие. К ней прилагается инструкция, так что, если голова на плечах есть, сперва почитай."
@@ -703,7 +703,7 @@ msgstr "Побеждая врагов в области «<sheet ContentFinderCo
 #. de: Mit <noun-de EObj 2 2009646 1 3 1> kannst du das in Pyros gesammelte Äthergemisch in <noun-de Item 5 24122 2 4 1> umwandeln.
 #. fr: Transformez l'éther composite accumulé en <noun-fr Item 12 24122 2 1> à l'aide du <noun-fr EObj 12 2009646 1 1> présent dans la région.
 #. macro: <capitalize><noun-en Item 3 24122 2 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en Item 3 24122 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24122, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24122 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24122, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Mark II crystal forge":"4db6fd63ec81","aether":"121cf0f81f85"}
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_321:1"
 msgid "<capitalize><noun-en Item 3 24122 2 1></capitalize> are created by converting accumulated vitiated aether with the aid of a Mark II crystal forge."
@@ -712,7 +712,7 @@ msgstr "Испорченный эфир можно преобразовать в
 #. ja: この「<sheet Item 24122 0>」は、<br>「エウレカウェポン・ピューロス」に、<br>サブパラメータを付与する際、一定数消費します。
 #. de: Bei der Implantation der Mnemen in einen Gegenstand wird eine bestimmte Anzahl von <noun-de Item 5 24122 2 3 1> verbraucht.
 #. fr: Vous aurez besoin d'une certaine quantité de <noun-fr Item 12 24122 2 1> pour attribuer des bonus additionnels à vos armes Eurêka Pyros.
-#. macro: <noun-en Item 3 24122 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24122, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24122 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24122, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_322:1"
 msgid "In order to enhance a Pyros weapon, you must possess the requisite quantity of <noun-en Item 3 24122 2 1>."
 msgstr "Чтобы улучшить оружие «Эврика» из Пироса, вам понадобится нужное количество предметов <noun-en Item 3 24122 2 1>."
@@ -727,7 +727,7 @@ msgstr "Чтобы наделить оружие из Пироса дополн�
 #. ja: このとき、付与されるサブパラメータはランダムで決定されますが、<br>「<sheet Item 24122 0>」を消費することで、<br>何度でも付与をやり直すことができます。
 #. de: Mit ausreichend <noun-de Item 5 24122 2 3 1> kann der Prozess beliebig oft wiederholt werden.
 #. fr: Des bonus additionnels seront extraits au hasard, et vous aurez le choix de les conserver ou non. S'ils ne vous plaisent pas, vous pourrez toujours retenter votre chance en dépensant de nouveau <noun-fr Item 1 24122 2 1>.
-#. macro: <noun-en Item 3 24122 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24122, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24122 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24122, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Random":"0199a944a73b"}
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_324:1"
 msgid "The strength and nature of these properties will be determined at random. Moreover, should you possess sufficient <noun-en Item 3 24122 2 1>, this process may be repeated."
@@ -847,7 +847,7 @@ msgstr "Сколько бы я ни болтал о том, как исполь�
 #. ja: ピューロス帯での「エウレカウェポン」の強化には、<br>「<sheet Item 24124 0>」が必要になります。
 #. de: Um die Eureka-Waffen zu verstärken, werden <noun-de Item 5 24124 2 4 1> benötigt.
 #. fr: Pour renforcer vos armes Eurêka sur Pyros, vous aurez besoin de <noun-fr Item 12 24124 2 1>.
-#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Eureka":"1df5b429b420","Gerolt":"f0be5f86ecde"}
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_381:1"
 msgid "Gerolt requires <noun-en Item 3 24124 2 1> to augment Eureka weapons further."
@@ -856,7 +856,7 @@ msgstr "Для дальнейшего улучшения оружия Эврик
 #. ja: また、強化段階によっては、<br>「<sheet Item 24124 0>」とは異なるアイテムも使用します。<br>プレイヤー同士で情報交換をして、探してみましょう！
 #. de: Es scheint, als würdest du außer Pyros-Kristallen noch etwas anderes benötigen. Du solltest dich mit Gleichgesinnten austauschen, um herauszufinden, was das besondere Material ist.
 #. fr: Par ailleurs, selon le niveau d'amélioration de votre arme Eurêka, il se peut que vous deviez fournir un ingrédient sup<shy>plé<shy>men<shy>tai<shy>re. Discutez avec les autres joueurs qui ont foulé le sol d'Eurêka Pyros afin d'en apprendre plus sur ce composant mystérieux<nbsp>!
-#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 24124 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 24124, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Eureka":"1df5b429b420"}
 msgctxt "custom/005/CtsErkEureka3Gerolt_00514:TEXT_CTSERKEUREKA3GEROLT_00514_SYSTEM_000_382:1"
 msgid "Moreover, to augment Eureka weapons beyond the initial stage, you will need to procure something other than <noun-en Item 3 24124 2 1>. Speak with other players and share information to discover how to proceed!"

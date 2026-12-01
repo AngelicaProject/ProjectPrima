@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: 「ゾディアックウェポン」を作るための準備が整ったようだな。<br>さぁ、さっそく再創造を行おうではないか！
@@ -54,10 +54,10 @@ msgstr "Отмена"
 #. de: <if ($n1 == 9491)><capitalize><noun-de Item 5 9491 1 4 1></capitalize> und <noun-de Item 2 9500 1 4 1> rekonstruieren<else><capitalize><noun-de Item 1 $n1 1 4 1></capitalize> rekonstruieren</if>?
 #. fr: Voulez-vous vraiment forger <if ($n1 == 9491)><noun-fr Item 12 9491 1 1> et <noun-fr Item 12 9500 1 1><else><noun-fr Item 2 $n1 1 1></if><nbsp>?
 #. macro: <if ($n1 == 9491)><noun-en Item 3 9491 1 1> and <noun-en Item 3 9500 1 1><else><capitalize><noun-en Item 3 $n1 1 1></capitalize></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 == 9491 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 9491 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 9491, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 9500 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 9500, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 9491 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 9491, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 9500 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 9500, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <capitalize><noun-en Item 3 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/002/CmnDefRelicWeapon050Trade_00221:TEXT_CMNDEFRELICWEAPON050TRADE_00221_YESNO_MESSAGE:1"
 msgid "Recreate <if ($n1 == 9491)><noun-en Item 3 9491 1 1> and <noun-en Item 3 9500 1 1><else><capitalize><noun-en Item 3 $n1 1 1></capitalize></if>?"
 msgstr "Воссоздать <if ($n1 == 9491)><noun-en Item 3 9491 1 1> и <noun-en Item 3 9500 1 1><else><capitalize><noun-en Item 3 $n1 1 1></capitalize></if>?"
@@ -122,7 +122,7 @@ msgstr "...Разве я совсем недавно не воссоздал т�
 #. ja: すでに「<sheet Item $n1 0>」を所持しています。
 #. de: Du besitzt <noun-de Item 2 $n1 1 4 1> bereits.
 #. fr: Vous possédez déjà <noun-fr Item 2 $n1 1 1>.
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/002/CmnDefRelicWeapon050Trade_00221:TEXT_CMNDEFRELICWEAPON050TRADE_00221_SYSTEM_000_060:1"
 msgid "You already possess <noun-en Item 1 $n1 1 1>."
 msgstr "У тебя уже есть <noun-en Item 3 $n1 1 1>."
@@ -417,7 +417,7 @@ msgstr "Сасукэ, герой, освободивший народ от ти�
 #. ja: 英雄の力を、魂の祝福を、星の輝きを、すべて受け取るがいい！<br>これが「ゾディアックウェポン」にして、お主の新しい力……<br>「<sheet Item $n1 0>」だ！
 #. de: Lass dich tragen von heroischem Mute, vertrau auf den Schutz der Seelen und leuchte im Glanz der Sterne, <split " " 1><string $gs1></split>. Dies ist die Zodiak-Waffe, für die du so unbeirrt gestritten hast: <noun-de Item 3 $n1 1 1 1>!
 #. fr: Aheum<nbsp>! Je suppose que ma petite leçon d'histoire peut attendre. <split " " 1><string $gs1></split>, voici <noun-fr Item 2 $n1 1 1>, l'arme du zodiaque pour laquelle vous avez lutté avec tant de courage<nbsp>! Puisse-t-elle vous permettre de réaliser vos rêves<nbsp>!
-#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/002/CmnDefRelicWeapon050Trade_00221:TEXT_CMNDEFRELICWEAPON050TRADE_00221_JALZAHN_000_212:1"
 msgid "Come, take up your <noun-en Item 3 $n1 1 1>─born of stars' radiance, forged through heroes' might, and imbued with souls' blessing!"
 msgstr "Возьми <noun-en Item 3 $n1 1 1> — оружие, рождённое сиянием звёзд, выкованное силой героев и наделённое благословением душ!"

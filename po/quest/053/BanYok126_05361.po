@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: <ui-color 508><ui-edge-color 509>特殊ルール： レベルアジャスト受注クラス・ジョブ制限</ui-edge-color></ui-color><br>※本クエストは受注時のクラスでのみ進行します。<br><br>雪守の塚屋のヴヤーグーは、岩兵を案じているようだ。
@@ -58,8 +58,8 @@ msgstr "Поговорите с Зархоркуром в Зиргорте с р
 #. kind: objective
 #. macro: <if ($n4 == 9)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the golem tinkerer</if><else><if ($n4 == 10)><if ($n… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 9 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the golem tinkerer</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 < number parameter 2 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($n4 == 10)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the golem tinkerer</if><else><if ($n4 == 11)><if ($… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 11)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the golem tinkerer</if><else><if ($n4 == 8)><if ($n… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 11 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 8)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the golem tinkerer</if><else><if ($n4 == 12)><if ($n… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 8 (condition: may be reworded, restructured, added, or dropped)
@@ -81,13 +81,13 @@ msgctxt "quest/053/BanYok126_05361:TEXT_BANYOK126_05361_TODO_02:1"
 msgid "Speak with Vuyargur."
 msgstr "Поговорите с Вуяргуром."
 
-# aeria-name-cases: 82f55a2df506 first=nom
 #. ja: お手数ですが、改めて岩兵の整備にご協力を頼めますか？<br>やはり古いものですので、以前作っていただいた部材以外にも、<br>少し怪しい挙動をしている箇所があるようなのです。
 #. de: Dürfte ich dich darum bitten, die Wartung eines Steinwächters zu über<shy>nehmen? Du hast letztes Mal gute Arbeit geleistet, aber da es sich um ein älteres Exemplar handelt, stehen hier und da immer mal wieder kleinere Reparaturen an.
 #. fr: <split " " 1><string $gs1></split>, serais-tu disponible pour quelques travaux d'ENTRETIEN sur le soldat de pierre<nbsp>? Depuis la dernière réparation, un nouveau DYSFONCTIONNEMENT a été constaté.
 #. speaker: VUYARGUR
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 82f55a2df506 first=nom
 # aeria-terms: {"golem":"686cb15588c4"}
 msgctxt "quest/053/BanYok126_05361:TEXT_BANYOK126_05361_VUYARGUR_000_001:1"
 msgid "Forgive me, <split \" \" 1><string $gs1></split>, but could I entrust you with more golem maintenance? Though its function is restored, a construct of its age needs regular upkeep."
@@ -110,13 +110,13 @@ msgctxt "quest/053/BanYok126_05361:TEXT_BANYOK126_05361_VUYARGUR_000_003:1"
 msgid "Xarhorkur should have more information for you. You'll find her at Zirgorteh the Open-armed."
 msgstr "Зархоркур расскажет подробнее. Вы найдёте её в Зиргорте с распростёртыми объятиями."
 
-# aeria-name-cases: e85700d1f332 first=nom
 #. ja: ああ、岩兵用の部材の件ですね！<br>細かい仕事なもので、腕のいいあなたにお願いしたかったんです。<br>材料はたっぷり用意してありますよ！
 #. de: Ah, ich bin froh, dass du da bist. Unser guter alter Steinwächter braucht neue Ersatzteile, was keine einfache Aufgabe ist. Umso beruhigter bin ich, dass sie dir anvertraut wurde! Ich habe schon alle Materialien bereitgelegt.
 #. fr: Merci d'être <if $gn4>venue<else>venu</if>, <split " " 1><string $gs1></split><nbsp>! Je suis contente de pouvoir compter sur toi pour un tel travail de précision.
 #. speaker: XARHORKUR
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: e85700d1f332 first=nom
 # aeria-terms: {"job":"a9421a81ecaa"}
 msgctxt "quest/053/BanYok126_05361:TEXT_BANYOK126_05361_XARHORKUR_000_004:1"
 msgid "Glad you're here, <split \" \" 1><string $gs1></split>. The components we need are rather intricate, which is why I requested you and your deft hands for the job."
@@ -212,13 +212,13 @@ msgctxt "quest/053/BanYok126_05361:TEXT_BANYOK126_05361_GOLEMYOK05361_000_018:1"
 msgid "Granted, we're still learning through trial and error at this stage, so we may have need to call upon you again, if that's all right. Many thanks!"
 msgstr "Мы пока что действуем методом проб и ошибок, так что, если вы не против, ещё обратимся к вам за помощью. Большое спасибо!"
 
-# aeria-name-cases: de5c6fa5a590 first=nom
 #. ja: ああ、またもや岩兵を助けてくださり……。<br>ご協力、まことに感謝します。
 #. de: Und wieder einmal hast du unseren guten alten Steinwächter zum Laufen gebracht. Wir wissen deine Hilfe wirklich sehr zu schätzen!
 #. fr: Encore une fois, notre vaillant soldat de pierre peut te dire MERCI, <split " " 1><string $gs1></split><nbsp>!
 #. speaker: VUYARGUR
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: de5c6fa5a590 first=nom
 # aeria-terms: {"golem":"686cb15588c4"}
 msgctxt "quest/053/BanYok126_05361:TEXT_BANYOK126_05361_VUYARGUR_000_020:1"
 msgid "Once again, our golem is restored by your hand. Thank you, <split \" \" 1><string $gs1></split>."

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: 自動魔紋描画開始…<br>魔法戦ヲ再開シマス
@@ -647,9 +647,9 @@ msgstr "Шкох... Пощады, пощады!<br>Пойду домой к же
 #. fr: <capitalize><noun-fr BNpcName 1 $n1 1 1></capitalize> <if ($n1 == 7626)>sont apparu<if "<sheet BNpcName $n1 6>">e</if>s<else><if ($n1 == 8792)>sont apparu<if "<sheet BNpcName $n1 6>">e</if>s<else><if ($n1 == 13283)>sont apparu<if "<sheet BNpcName $n1 6>">e</if>s<else><if ($n1 == 14021)>sont apparu<if "<sheet BNpcName $n1 6>">e</if>s<else>est apparu<if "<sheet BNpcName $n1 6>">e</if></if></if></if></if><nbsp>!
 #. macro: <if ($n2 == 0)><capitalize><noun-en BNpcName 1 $n1 1 1></capitalize> appears!<else><capitalize><noun-en BNpcName 3 $n1 2 1></capitalize> appear!</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 == 0 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <capitalize><noun-en BNpcName 1 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en BNpcName 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <capitalize><noun-en BNpcName 3 $n1 2 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en BNpcName 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "NpcYell:4085:0:13"
 msgid "<if ($n2 == 0)><capitalize><noun-en BNpcName 1 $n1 1 1></capitalize> appears!<else><capitalize><noun-en BNpcName 3 $n1 2 1></capitalize> appear!</if>"
 msgstr "<if ($n2 == 0)><capitalize><noun-en BNpcName 3 $n1 1 1></capitalize> появляется!<else><capitalize><noun-en BNpcName 3 $n1 2 1></capitalize> появляются!</if>"
@@ -658,7 +658,7 @@ msgstr "<if ($n2 == 0)><capitalize><noun-en BNpcName 3 $n1 1 1></capitalize> п�
 #. de: <capitalize><noun-de BNpcName 2 $n1 1 1 1></capitalize> ist irgendwohin verschwunden.
 #. fr: <capitalize><noun-fr BNpcName 2 $n1 1 1></capitalize> a disparu...
 #. macro: <capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "NpcYell:4086:0:13"
 msgid "<capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> withdraws..."
 msgstr "<capitalize><noun-en BNpcName 3 $n1 1 1></capitalize> отступает..."
@@ -667,7 +667,7 @@ msgstr "<capitalize><noun-en BNpcName 3 $n1 1 1></capitalize> отступает
 #. de: <capitalize><noun-de BNpcName 2 $n1 1 1 1></capitalize> ist besiegt und <noun-de Treasure 1 $n2 1 1 1> ist erschienen!
 #. fr: <capitalize><noun-fr BNpcName 2 $n1 1 1></capitalize> a laissé un <sheet Treasure $n2 0><nbsp>!
 #. macro: <sheet Treasure $n2 0> — a value from a game data sheet, such as a name; sheet = Treasure, row = number parameter 2, column = 0 (game data: keep it; it may move or repeat)
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "NpcYell:4087:0:13"
 msgid "A <sheet Treasure $n2 0> is discovered upon defeating <noun-en BNpcName 2 $n1 1 1>!"
 msgstr "После победы над <noun-en BNpcName 3 $n1 1 1> найдено сокровище: <sheet Treasure $n2 0>!"
@@ -676,7 +676,7 @@ msgstr "После победы над <noun-en BNpcName 3 $n1 1 1> найден
 #. de: <if ($n2 == 0)><capitalize><noun-de BNpcName 2 $n1 1 1 1></capitalize> ist geflohen!<else><capitalize><noun-de BNpcName 2 $n1 2 1 1></capitalize> sind geflohen!</if>
 #. fr: <capitalize><noun-fr BNpcName 2 $n1 1 1></capitalize> s'est enfui<if "<sheet BNpcName $n1 6>">e</if><nbsp>!
 #. macro: <capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "NpcYell:4088:0:13"
 msgid "<capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> escapes!"
 msgstr "<capitalize><noun-en BNpcName 3 $n1 1 1></capitalize> сбегает!"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: <ui-color 508><ui-edge-color 509>特殊ルール： レベルアジャスト受注クラス・ジョブ制限</ui-edge-color></ui-color><br>※本クエストは受注時のクラスでのみ進行します。<br><br>雪守の塚屋のヴヤーグーは、防寒具の製作を頼みたいようだ。
@@ -58,8 +58,8 @@ msgstr "Поговорите с Гархарлором."
 #. kind: objective
 #. macro: <if ($n4 == 9)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the pleasant Pelupelu</if><else><if ($n4 == 10)><if … — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 9 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the pleasant Pelupelu</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 < number parameter 2 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($n4 == 10)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the pleasant Pelupelu</if><else><if ($n4 == 11)><if… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 11)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the pleasant Pelupelu</if><else><if ($n4 == 8)><if … — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 11 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 8)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the pleasant Pelupelu</if><else><if ($n4 == 12)><if … — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 8 (condition: may be reworded, restructured, added, or dropped)
@@ -106,13 +106,13 @@ msgctxt "quest/053/BanYok107_05342:TEXT_BANYOK107_05342_VUYARGUR_000_002:1"
 msgid "Might I ask you to design these vestments in my stead? Something that will keep any visitor from succumbing to the cold, no matter their size... An adjustable poncho, perhaps."
 msgstr "Не могли бы вы придумать для них подходящую одежду? Что-нибудь, что защитит от холода любого гостя, какого бы он ни был роста... Может, регулируемое пончо?"
 
-# aeria-name-cases: 60775668a304 first=nom
 #. ja: あなたの作ってくれた、訪問者向けのポンチョが、<br>非常に好評だったそうで……<br>是非とも買い付けたいと連絡があったのです。
 #. de: Gute Neuigkeiten, <split " " 1><string $gs1></split>. Deine handgefertigten Ponchos sind an Zirgorteh dem Grüßenden in aller Munde. Tatsächlich habe ich gerade von einem der Händler zu Besuch hier erfahren, dass er einige Gewänder von dir kaufen möchte.
 #. fr: Excellente nouvelle, <split " " 1><string $gs1></split>. Les PONCHOS que tu as fabriqués l'autre fois ont rencontré un franc succès. Nos VISITEURS aimeraient t'en acheter d'autres.
 #. speaker: VUYARGUR
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 60775668a304 first=nom
 # aeria-terms: {"Zirgorteh the Open-armed":"a7c0e5f2fa3b","merchant":"c21a70778174"}
 msgctxt "quest/053/BanYok107_05342:TEXT_BANYOK107_05342_VUYARGUR_000_005:1"
 msgid "Excellent news, <split \" \" 1><string $gs1></split>. Your handcrafted ponchos have been the talk of Zirgorteh the Open-armed. In fact, I've received word that one of our merchant visitors wishes to purchase a few garments from you."
@@ -253,13 +253,13 @@ msgctxt "quest/053/BanYok107_05342:TEXT_BANYOK107_05342_VUYARGUR_000_061:1"
 msgid "As our work continues, I do not doubt the restoration will see the mountain flourish with guests. Perhaps it would be prudent to craft a surplus of ponchos for them in the future..."
 msgstr "По мере восстановления здесь будет всё больше гостей. Наверное, стоит заранее сшить для них запас пончо..."
 
-# aeria-name-cases: 4d4b2d484f25 first=nom
 #. ja: ポンチョを渡してくださったのですね、ありがとうございます。<br>彼のように、訪れてくれる行商人が更に増えてくれれば、<br>復旧作業も更に進んでいくはずです。
 #. de: Vielen Dank, dass du die Ponchos bei unserem befreundeten Händler abgeliefert hast, <split " " 1><string $gs1></split>. Er und seine Kollegen sind ein wichtiger Teil unserer Restaurierungsarbeiten.
 #. fr: Merci d'avoir à nouveau remis tes commandes à nos AMIS. Avec ces tenues adaptées, d'autres Pelupelu pourront venir nous rendre VISITE sur cette montagne, sans craindre le froid<nbsp>!
 #. speaker: VUYARGUR
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 4d4b2d484f25 first=nom
 # aeria-terms: {"merchant":"c21a70778174"}
 msgctxt "quest/053/BanYok107_05342:TEXT_BANYOK107_05342_VUYARGUR_000_065:1"
 msgid "Thank you for delivering the ponchos to our merchant friend, <split \" \" 1><string $gs1></split>. He and his fellows are a vital aspect of our restoration project."
