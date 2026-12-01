@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: <ui-color 508><ui-edge-color 509>特殊ルール： レベルアジャスト受注クラス・ジョブ制限</ui-edge-color></ui-color><br>ホーパーズ・ホールドにいるドリーミングウェイは、ドリーミング・ワークショップの拡張をしたいようだ。
@@ -95,8 +95,8 @@ msgstr "Поговорите с Дримингвеем ещё раз."
 #. kind: objective
 #. macro: <if ($n4 == 9)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Dreamingway</if><else><if ($n4 == 10)><if ($n1 < $n2… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 9 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Dreamingway</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 < number parameter 2 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($n4 == 10)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Dreamingway</if><else><if ($n4 == 11)><if ($n1 < $n… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 11)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Dreamingway</if><else><if ($n4 == 8)><if ($n1 < $n2… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 11 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 8)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Dreamingway</if><else><if ($n4 == 12)><if ($n1 < $n2… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 8 (condition: may be reworded, restructured, added, or dropped)
@@ -188,13 +188,13 @@ msgctxt "quest/046/BanLop002_04682:TEXT_BANLOP002_04682_DREAMINGWAY_000_015:1"
 msgid "In that case, let us sally forth forthwith!"
 msgstr "Тогда не будем терять времени!"
 
-# aeria-name-cases: d8dad27befe9 first=nom
 #. ja: <split " " 1><string $gs1></split>さんも、<br>グレーテスト・エンズヴィルまで、一緒に会いに行ってみましょっ！？
 #. de: Und mit „wir“ meine ich uns beide. Du kommst doch mit, oder?
 #. fr: Et vous allez m'accompagner, n'est-ce pas <split " " 1><string $gs1></split><nbsp>?
 #. speaker: DREAMINGWAY
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: d8dad27befe9 first=nom
 # aeria-terms: {"Etheirys":"898c7a923893"}
 msgctxt "quest/046/BanLop002_04682:TEXT_BANLOP002_04682_DREAMINGWAY_000_016:1"
 msgid "...And by “us,” I of course mean you and me, <split \" \" 1><string $gs1></split>! We require your powers of persuasion as a person of Etheirys."
@@ -226,13 +226,13 @@ msgctxt "quest/046/BanLop002_04682:TEXT_BANLOP002_04682_REPAIRINGWAY_000_021:1"
 msgid "That I am. And you are...?"
 msgstr "Да. А вы кто?"
 
-# aeria-name-cases: b7b1f43ab606 first=nom
 #. ja: ぼくは、ドリーミングウェイ！<br>実は、ぼくたちの活動に加わってくれたらなって思って、<br>お誘いにきたんだぁ～！
 #. de: Na, ich bin es, der fragt! Meiner einer, Dreamingway! Wir würden dich gern einladen, an unserem Projekt teilzunehmen.
 #. fr: Moi, c'est Dreamingway<nbsp>! En résumé, on a besoin de Loporrites comme toi, donc je suis venu t'inviter à rejoindre notre projet<nbsp>!
 #. speaker: DREAMINGWAY
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: b7b1f43ab606 first=nom
 # aeria-terms: {"Dreamingway":"a52e86770d21"}
 msgctxt "quest/046/BanLop002_04682:TEXT_BANLOP002_04682_DREAMINGWAY_000_022:1"
 msgid "I'm Dreamingway, and this is the illustrious <split \" \" 1><string $gs1></split>! We're here to invite you to join a project of utmost import."

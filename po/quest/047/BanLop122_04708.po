@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: <ui-color 508><ui-edge-color 509>特殊ルール： レベルアジャスト受注クラス・ジョブ制限</ui-edge-color></ui-color><br>※本クエストは受注時のクラスでのみ進行します。<br><br>ホーパーズ・ホールドのマネージングウェイは、塗料の増産に協力してほしいようだ。
@@ -58,8 +58,8 @@ msgstr "Поговорите с Пейнтингвеем в Любимцах Л�
 #. kind: objective
 #. macro: <if ($n4 == 9)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Paintingway</if><else><if ($n4 == 10)><if ($n1 < $n2… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 9 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Paintingway</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 < number parameter 2 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($n4 == 10)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Paintingway</if><else><if ($n4 == 11)><if ($n1 < $n… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 11)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Paintingway</if><else><if ($n4 == 8)><if ($n1 < $n2… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 11 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 8)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Paintingway</if><else><if ($n4 == 12)><if ($n1 < $n2… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 8 (condition: may be reworded, restructured, added, or dropped)
@@ -114,13 +114,13 @@ msgctxt "quest/047/BanLop122_04708:TEXT_BANLOP122_04708_SUPPORTER4708_000_004:1"
 msgid "\\<blip> Ready and happy to provide for you."
 msgstr "Бип! Готов снабдить вас всем необходимым."
 
-# aeria-name-cases: 74da941fd59d first=nom
 #. ja: お手伝いに来てくれたんだね、どうもありがとう！<br>ちょうどいま、近くのキノコを採集しているところさ。<br>これを入れると塗料がギラッギラになるんだよ。
 #. de: Verstehe. Der gute Managingway hat dich also geschickt, um mir bei der Farbherstellung zu helfen, was? Sehr gut. Ich bin gerade damit beschäftigt, Pilze zu sammeln. Nein, nicht fürs Abendessen, Dummerchen! Für die Farbe natürlich! Die bekommt davon so einen schönen Glanz<nbsp>...
 #. fr: Vous venez de la part de Managingway<nbsp>? J'étais justement en train de récolter quelques champignons in<shy>dis<shy>pen<shy>sa<shy>bles à l'élaboration de pigments.
 #. speaker: PAINTINGWAY
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 74da941fd59d first=nom
 msgctxt "quest/047/BanLop122_04708:TEXT_BANLOP122_04708_PAINTINGWAY_000_010:1"
 msgid "What a relief to see you, <split \" \" 1><string $gs1></split>. I was hoping I might ask for your help!"
 msgstr "Какое облегчение, что вы пришли, <split \" \" 1><string $gs1></split>. Я как раз надеялся попросить вас о помощи!"

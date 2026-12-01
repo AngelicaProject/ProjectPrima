@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: アンジェロに指示を出し、テンパードたちの精神汚染を治療しろ！
@@ -471,7 +471,7 @@ msgstr "Ваше отчаяние повторяется!"
 #. de: <capitalize><noun-de BNpcName 2 $n1 1 1 1></capitalize> ist abgetrennt!
 #. fr: <capitalize><noun-fr BNpcName 2 $n1 1 1></capitalize> a été tranchée<nbsp>!
 #. macro: <capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10060:0:5"
 msgid "<capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> has been severed!"
 msgstr "Отсечено: <noun-en BNpcName 3 $n1 1 1>!"
@@ -854,7 +854,7 @@ msgstr "Запрос на ремонт отменён. Игрок слишком
 #. de: <capitalize><noun-de Item 2 $n1 1 1 1></capitalize> wurde repariert.
 #. fr: La réparation <noun-fr Item 9 $n1 1 1> est terminée.
 #. macro: <capitalize><noun-en Item 2 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10108:0:5"
 msgid "<capitalize><noun-en Item 2 $n1 1 1></capitalize> has been repaired."
 msgstr "Отремонтировано: <sheet Item $n1 0>"
@@ -979,7 +979,7 @@ msgstr "У вас нет подходящих семян"
 #. ja: <sheet Item $n1 0>は所持数の上限に達しているため、受け取れません。
 #. de: Du kannst <if ($n2 == 1)><noun-de Item 2 $n1 1 4 1><else><noun-de Item 2 $n1 2 4 1></if> nicht erhalten, da du die Obergrenze erreicht hast.
 #. fr: <capitalize><noun-fr Item 2 $n1 1 1></capitalize> ne peut être obtenu<if "<sheet Item $n1 6>">e</if><nbsp>: votre sacoche est pleine.
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10124:0:5"
 msgid "Unable to claim. Obtainable <noun-en Item 3 $n1 2 1> exceed maximum isleventory space."
 msgstr "Не удалось получить предмет «<sheet Item $n1 0>»: недостаточно места в инвентаре острова"
@@ -1023,9 +1023,9 @@ msgstr "У вас нет предметов в количестве, превы�
 #. de: <capitalize><num $n2></capitalize> <if ($n2 == 1)><noun-de Item 5 $n1 $n2 1 1> wurde<else><noun-de Item 5 $n1 $n2 1 1> wurden</if> verschifft.
 #. fr: Vous avez envoyé <if ($n2 == 1)><noun-fr Item 1 $n1 1 1><else><num $n2> <noun-fr Item 12 $n1 2 1></if>.
 #. macro: <if ($n2 == 1)><noun-en Item 1 $n1 1 1><else><num $n2> <noun-en Item 3 $n1 $n2 1></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 == 1 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 $n2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 $n2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10130:0:5"
 msgid "You export <if ($n2 == 1)><noun-en Item 1 $n1 1 1><else><num $n2> <noun-en Item 3 $n1 $n2 1></if>."
 msgstr "Выставлено на продажу: <sheet Item $n1 0><if ($n2 == 1)><else> × <num $n2></if>"
@@ -1041,7 +1041,7 @@ msgstr "Вы отправили на продажу все подходящие 
 #. ja: <sheet Item $n1 0>が所持上限に達しているため、受け取ることができません。
 #. de: Du kannst <noun-de Item 2 $n1 2 4 1> nicht erhalten, da du die Obergrenze erreicht hast.
 #. fr: Impossible d'obtenir davantage <noun-fr Item 8 $n1 2 1>, votre sacoche est pleine.
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10132:0:5"
 msgid "You cannot carry any more <noun-en Item 3 $n1 2 1>."
 msgstr "Достигнут предел количества предмета: <sheet Item $n1 0>"
@@ -1163,7 +1163,7 @@ msgstr "Прозвище не соответствует правилам. Вв�
 #. ja: 「<sheet BNpcName $n1 0>」を逃がしました。
 #. de: Du hast <noun-de BNpcName 2 $n1 1 4 1> freigelassen.
 #. fr: Vous avez relâché <noun-fr BNpcName 2 $n1 1 1>.
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10149:0:5"
 msgid "You release <noun-en BNpcName 2 $n1 1 1>."
 msgstr "Вы отпускаете <noun-en BNpcName 3 $n1 1 1>"
@@ -1631,7 +1631,7 @@ msgstr "Пора поговорить с решительным землекоп
 #. ja: <sheet Item $n1 0>を登録しました。
 #. de: <capitalize><noun-de Item 2 $n1 1 1 1></capitalize> wurde als Projektion registriert.
 #. fr: Vous avez enregistré <noun-fr Item 2 $n1 1 1>.
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Glamour":"9454ed75de49"}
 msgctxt "LogMessage:10213:0:5"
 msgid "Registered <noun-en Item 2 $n1 1 1> to glamour list."
@@ -1663,7 +1663,7 @@ msgstr "Не удалось выбрать предмет. Вы слишком �
 #. ja: <sheet Item $n1 0>が不足しているため実行できません。
 #. de: Du hast nicht genügend <noun-de Item 5 $n1 2 4 1>.
 #. fr: Action impossible. Vous ne possédez pas <noun-fr Item 8 $n1 1 1>.
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10217:0:5"
 msgid "Unable to process request due to lack of <noun-en Item 3 $n1 2 1>."
 msgstr "Не хватает предмета «<sheet Item $n1 0>»"
@@ -1823,7 +1823,7 @@ msgstr "Награда недоступна: сезон сменился"
 #. de: <sheet MJIText $n2 0> wurde fertiggestellt. Bitte prüfe <noun-de EObj 2 $n1 1 4 1>, um den Bau abzuschließen.
 #. fr: <sheet MJIText $n2 0><nbsp>: con<shy>struc<shy>tion terminée. Veuillez consulter <noun-fr EObj 2 $n1 1 1> pour terminer l'opération.
 #. macro: <sheet MJIText $n2 0> — a value from a game data sheet, such as a name; sheet = MJIText, row = number parameter 2, column = 0 (game data: keep it; it may move or repeat)
-#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10239:0:5"
 msgid "Construction of <sheet MJIText $n2 0> is complete. Access <noun-en EObj 2 $n1 1 1> to perform a final inspection of the structure."
 msgstr "Строительство «<sheet MJIText $n2 0>» завершено. Проверьте <noun-en EObj 3 $n1 1 1>, чтобы осмотреть постройку"
@@ -2167,9 +2167,9 @@ msgstr "Здесь это не действует..."
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>obtain<else>obtains</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en DeepDungeonDemiclone 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = DeepDungeonDemiclone, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en DeepDungeonDemiclone 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = DeepDungeonDemiclone, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10285:0:5"
 msgid "<capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> <if ($gs1 == $gs2)>obtain<else>obtains</if> <noun-en DeepDungeonDemiclone 1 $n1 1 1>."
 msgstr "<capitalize><if ($gs1 == $gs2)>Вы получаете<else><if $gn7><noun-en ObjStr 3 $gn7 1 1><else>{$gs2}</if> получает</if></capitalize> предмет «<noun-en DeepDungeonDemiclone 3 $n1 1 1>»"
@@ -2177,7 +2177,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы получаете<else><if $gn7><no
 #. ja: <if $gn7><sheet ObjStr $gn7 0><else>{$gs2}</if>たちは、<sheet DeepDungeonDemiclone $n1 9>を手に入れた！
 #. de: Ihr habt <noun-de DeepDungeonDemiclone 1 $n1 1 4 1> erhalten!
 #. fr: <capitalize><if ($gs1 == $gs2)>vous<else><if $gn7><noun-fr ObjStr 2 $gn7 1 1><else><if (2 == 9)><if $gn66>d'<else>de<nbsp></if><string $gs2><else><if $gn5><sheet Attributive 2 36><string $gs2><else><sheet Attributive 2 28><string $gs2></if></if></if></if></capitalize> <if ($gs1 == $gs2)>et vos compagnons avez<else>et ses compagnons ont</if> obtenu <noun-fr DeepDungeonDemiclone 1 $n1 1 1>.
-#. macro: <noun-en DeepDungeonDemiclone 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = DeepDungeonDemiclone, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en DeepDungeonDemiclone 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = DeepDungeonDemiclone, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Party":"66ce98c91d3e"}
 msgctxt "LogMessage:10286:0:5"
 msgid "The party obtains <noun-en DeepDungeonDemiclone 1 $n1 1 1>."
@@ -2186,7 +2186,7 @@ msgstr "Отряд получает предмет «<noun-en DeepDungeonDemiclo
 #. ja: <sheet DeepDungeonDemiclone $n1 9>はこれ以上、持つことができないようだ。宝箱に戻した……
 #. de: Du kannst <noun-de DeepDungeonDemiclone 4 $n1 2 4 1> mehr aufnehmen und legst deinen Fund zurück in die Truhe.
 #. fr: Vous ne pouvez pas obtenir davantage <noun-fr DeepDungeonDemiclone 8 $n1 2 1> et avez remis celui-ci dans le coffre.
-#. macro: <noun-en DeepDungeonDemiclone 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = DeepDungeonDemiclone, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en DeepDungeonDemiclone 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = DeepDungeonDemiclone, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10287:0:5"
 msgid "You return <noun-en DeepDungeonDemiclone 2 $n1 1 1> to the coffer. You cannot carry any more of that item."
 msgstr "Вы возвращаете предмет «<noun-en DeepDungeonDemiclone 3 $n1 1 1>» в сундук. Больше этот предмет не унести"
@@ -2197,7 +2197,7 @@ msgstr "Вы возвращаете предмет «<noun-en DeepDungeonDemiclo
 #. macro: <if-self $n1>You use<else><capitalize><player-name $n1></capitalize> uses</if-self> — shows the first branch when the character is the player reading the text, otherwise the branch after <else>; player = number parameter 1 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <capitalize><player-name $n1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <player-name $n1> — the name of a player character; player = number parameter 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en DeepDungeonDemiclone 1 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = DeepDungeonDemiclone, form = 1, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en DeepDungeonDemiclone 1 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = DeepDungeonDemiclone, form = 1, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10288:0:5"
 msgid "<if-self $n1>You use<else><capitalize><player-name $n1></capitalize> uses</if-self> <noun-en DeepDungeonDemiclone 1 $n2 1 1>."
 msgstr "<if-self $n1>Вы используете<else><capitalize><player-name $n1></capitalize> использует</if-self> предмет «<noun-en DeepDungeonDemiclone 3 $n2 1 1>»"
@@ -3102,7 +3102,7 @@ msgstr "Нельзя использовать: враг ещё не ослабл
 #. ja: 対象が弱っているようだ。「<sheet EventItem $n1 0>」を使用しよう。
 #. de: Die Kreatur ist geschwächt! Verwende jetzt <noun-de Item 2 $n1 1 4 1>!
 #. fr: L'ennemi semble suf<shy>fi<shy>sam<shy>ment affaibli. Utilisez <noun-fr EventItem 2 $n1 1 1> sur lui.
-#. macro: <noun-en EventItem 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EventItem, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en EventItem 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EventItem, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Enemy":"d3725f2b4d0e"}
 msgctxt "LogMessage:10450:0:5"
 msgid "The enemy is weak─use <noun-en EventItem 2 $n1 1 1>!"
@@ -3502,9 +3502,9 @@ msgstr "Граница между мирами слабеет..."
 #. ja: <sheet Item $n1 0>の染色<num $n2>を<sheet Item $n3 0>を使って<sheet Stain $n4 6>に染色しました。
 #. de: Du benutzt <noun-de Item 1 $n3 1 4 1> für <noun-de Item 3 $n1 1 4 1>. Farbe <num $n2> hat nun den Ton „<sheet Stain $n4 6>“.
 #. fr: Vous teignez <noun-fr Item 2 $n1 1 1> avec <noun-fr Item 1 $n3 1 1>. Sa teinture <num $n2> a désormais la couleur “<sheet Stain $n4 6>”.
-#. macro: <noun-en Item 1 $n3 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 3, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n3 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 3, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <sheet Stain $n4 6> — a value from a game data sheet, such as a name; sheet = Stain, row = number parameter 4, column = 6 (game data: keep it; it may move or repeat)
 # aeria-terms: {"Dye":"7c39c73366c9"}
 msgctxt "LogMessage:10508:0:5"
@@ -3531,7 +3531,7 @@ msgstr "Слова Цеэтол Джа придают вам сил!"
 #. de: Du hast die Originalfarbe für Farbe <num $n2> <noun-de Item 3 $n1 1 2 1> wieder<shy>her<shy>gestellt.
 #. fr: Vous rétablissez la couleur d'origine <noun-fr Item 9 $n1 1 1> pour la teinture <num $n2>.
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Dye":"7c39c73366c9"}
 msgctxt "LogMessage:10511:0:5"
 msgid "You remove Dye <num $n2> from <noun-en Item 2 $n1 1 1>."
@@ -3933,7 +3933,7 @@ msgstr "Магия Рьокора Терте сковывает его прис�
 #. de: Du legst <noun-de Glasses 2 $n1 1 4 1> an.
 #. fr: Vous vous équipez <noun-fr Glasses 9 $n1 1 1>.
 #. macro: <capitalize><noun-en Glasses 3 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en Glasses 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Glasses, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Glasses 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Glasses, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10569:0:5"
 msgid "<capitalize><noun-en Glasses 3 $n1 1 1></capitalize> equipped."
 msgstr "Надето: <noun-en Glasses 3 $n1 1 1>"
@@ -3942,7 +3942,7 @@ msgstr "Надето: <noun-en Glasses 3 $n1 1 1>"
 #. de: Du legst <noun-de Glasses 2 $n1 1 4 1> ab.
 #. fr: Vous enlevez <noun-fr Glasses 2 $n1 1 1>.
 #. macro: <capitalize><noun-en Glasses 3 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en Glasses 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Glasses, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Glasses 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Glasses, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10570:0:5"
 msgid "<capitalize><noun-en Glasses 3 $n1 1 1></capitalize> unequipped."
 msgstr "Снято: <noun-en Glasses 3 $n1 1 1>"
@@ -4943,7 +4943,7 @@ msgstr "Нельзя использовать во время боя"
 #. fr: <capitalize><if ($gs1 == $gs2)>vous<else><if $gn7><noun-fr ObjStr 2 $gn7 1 1><else><if (2 == 9)><if $gn66>d'<else>de<nbsp></if><string $gs2><else><if $gn5><sheet Attributive 2 36><string $gs2><else><sheet Attributive 2 28><string $gs2></if></if></if></if></capitalize> <if ($gs1 == $gs2)>avez<else>a</if> démarré le partage en temps réel.
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10703:0:5"
 msgid "<if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> has started sharing a strategy board in real time."
 msgstr "<capitalize><if ($gs1 == $gs2)>Вы начали делиться стратегической доской в реальном времени<else><if $gn7><noun-en ObjStr 3 $gn7 1 1><else>{$gs2}</if> начал делиться стратегической доской в реальном времени</if></capitalize>"
@@ -4982,7 +4982,7 @@ msgstr "Нельзя создать новые папки. Выберите су
 #. fr: <capitalize><if ($gs1 == $gs2)>vous<else><if $gn7><noun-fr ObjStr 2 $gn7 1 1><else><if (2 == 9)><if $gn66>d'<else>de<nbsp></if><string $gs2><else><if $gn5><sheet Attributive 2 36><string $gs2><else><sheet Attributive 2 28><string $gs2></if></if></if></if></capitalize> <if ($gs1 == $gs2)>avez<else>a</if> partagé le tableau stratégique “<string $s1>”.
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10711:0:5"
 msgid "<if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> has shared a strategy board."
 msgstr "<capitalize><if ($gs1 == $gs2)>Вы поделились стратегической доской<else><if $gn7><noun-en ObjStr 3 $gn7 1 1><else>{$gs2}</if> поделился стратегической доской</if></capitalize>"
@@ -4992,7 +4992,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы поделились стратег�
 #. fr: <capitalize><if ($gs1 == $gs2)>vous<else><if $gn7><noun-fr ObjStr 2 $gn7 1 1><else><if (2 == 9)><if $gn66>d'<else>de<nbsp></if><string $gs2><else><if $gn5><sheet Attributive 2 36><string $gs2><else><sheet Attributive 2 28><string $gs2></if></if></if></if></capitalize> <if ($gs1 == $gs2)>avez<else>a</if> partagé le dossier de stratégie “<string $s1>”.
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <string $s1> — a text value passed to the string; value = text parameter 1 (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10712:0:5"
 msgid "<if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> has shared the strategy board “<string $s1>.”"
@@ -5098,8 +5098,8 @@ msgstr "Не удалось выполнить команду. Нельзя со
 #. fr: Vous obtenez <if ($n2 > 1)><num $n2> <noun-fr Item 12 $n1 2 1><else><noun-fr Item 1 $n1 1 1></if>.
 #. macro: <if ($n2 > 1)><num $n2> <noun-en Item 3 $n1 2 1><else><noun-en Item 1 $n1 1 1></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 > 1 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10750:0:5"
 msgid "You obtain <if ($n2 > 1)><num $n2> <noun-en Item 3 $n1 2 1><else><noun-en Item 1 $n1 1 1></if>."
 msgstr "Получено: <sheet Item $n1 0><if ($n2 > 1)> × <num $n2><else></if>"
@@ -5107,7 +5107,7 @@ msgstr "Получено: <sheet Item $n1 0><if ($n2 > 1)> × <num $n2><else></i
 #. ja: 「<sheet EObj $n1 0>」で充填しよう。
 #. de: An <noun-de EObj 5 $n1 1 3 1> Energie laden.
 #. fr: Rechargez-le en énergie à <noun-fr EObj 1 $n1 1 1>.
-#. macro: <noun-en EObj 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en EObj 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"energy":"95b2ab08778c"}
 msgctxt "LogMessage:10751:0:5"
 msgid "Replenish energy reserves using <noun-en EObj 1 $n1 1 1>."
@@ -5116,7 +5116,7 @@ msgstr "Пополните запас энергии с помощью объе�
 #. ja: <sheet Item $n1 0>は所持数の上限に達しているため、入手できませんでした。
 #. de: Du konntest <noun-de Item 4 $n1 2 4 1> erhalten, da du die Obergrenze erreicht hast.
 #. fr: Vous ne pouvez pas obtenir davantage <noun-fr Item 8 $n1 2 1>.
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10752:0:5"
 msgid "You cannot carry any more <noun-en Item 3 $n1 2 1>."
 msgstr "Достигнут предел количества предмета: <sheet Item $n1 0>"
@@ -5127,8 +5127,8 @@ msgstr "Достигнут предел количества предмета: <
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10753:0:5"
 msgid "Unable to gather. <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> cannot carry any more <noun-en Item 3 $n1 2 1>."
 msgstr "Не удалось собрать: <capitalize><if ($gs1 == $gs2)>вы не можете нести<else><if $gn7><noun-en ObjStr 3 $gn7 1 1><else>{$gs2}</if> не может нести</if></capitalize> больше предметов «<sheet Item $n1 0>»"
@@ -5139,8 +5139,8 @@ msgstr "Не удалось собрать: <capitalize><if ($gs1 == $gs2)>вы 
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10754:0:5"
 msgid "Unable to craft. <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> cannot carry any more <noun-en Item 3 $n1 2 1>."
 msgstr "Не удалось создать: <capitalize><if ($gs1 == $gs2)>вы не можете нести<else><if $gn7><noun-en ObjStr 3 $gn7 1 1><else>{$gs2}</if> не может нести</if></capitalize> больше предметов «<sheet Item $n1 0>»"
@@ -5245,7 +5245,7 @@ msgstr "Нельзя сесть в меха. Ваш класс отличает�
 #. ja: 「<sheet EObj $n1 0>」に再度取り付けよう。
 #. de: Erneut an <noun-de EObj 2 $n1 1 3 1> anbringen.
 #. fr: Replacez le réservoir d'énergie dans <noun-fr EObj 2 $n1 1 1>.
-#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Return":"238a1989fdee"}
 msgctxt "LogMessage:10768:0:5"
 msgid "Return the battery pack to <noun-en EObj 2 $n1 1 1>."
@@ -5367,7 +5367,7 @@ msgstr "Вы завершили космическую миссию «<sheet WKS
 #. ja: 支給された<sheet Item $n1 0>を装着した。
 #. de: Du hast <noun-de Item 1 $n1 1 4 1> bereitgemacht.
 #. fr: Vous avez mis comme appât <noun-fr Item 2 $n1 1 1> qui vous a été fourni<if "<sheet Item $n1 6>">e</if>.
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10784:0:5"
 msgid "You apply <noun-en Item 1 $n1 1 1> to your line."
 msgstr "На леску насажена наживка: <sheet Item $n1 0>"
@@ -5529,8 +5529,8 @@ msgstr "Поза голограммы изменена"
 #. fr: Vous avez gagné <if ($n2 == 1)><noun-fr Item 1 $n1 1 1><else><num $n2> <noun-fr Item 12 $n1 2 1></if> à la Roue de la fortune cosmique.
 #. macro: <if ($n2 >= 2)><num $n2> <noun-en Item 3 $n1 2 1><else><noun-en Item 1 $n1 1 1></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 >= 2 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10800:0:5"
 msgid "You obtain <if ($n2 >= 2)><num $n2> <noun-en Item 3 $n1 2 1><else><noun-en Item 1 $n1 1 1></if> from your cosmic fortune."
 msgstr "Получено: <sheet Item $n1 0><if ($n2 >= 2)> × <num $n2><else></if> за космическое везение"
@@ -5808,9 +5808,9 @@ msgstr "В инвентаре нет места. Возможно, вы не с�
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>board<else>boards</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Mount 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Mount, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Mount 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Mount, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10840:0:5"
 msgid "<capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> <if ($gs1 == $gs2)>board<else>boards</if> <noun-en Mount 2 $n1 1 1>."
 msgstr "<capitalize><if ($gs1 == $gs2)>Вы садитесь<else><if $gn7><noun-en ObjStr 3 $gn7 1 1><else>{$gs2}</if> садится</if></capitalize> на маунта «<noun-en Mount 3 $n1 1 1>»"
@@ -5821,7 +5821,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы садитесь<else><if $gn7><noun
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>have<else>has</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <sheet WKSMechaEventData $n1 1> — a value from a game data sheet, such as a name; sheet = WKSMechaEventData, row = number parameter 1, column = 1 (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10841:0:5"
@@ -6046,7 +6046,7 @@ msgstr "Вы изготовили всё необходимое для мисс�
 #. ja: コンテンツ内で通貨として使用可能な<sheet Item $n1 0>を獲得しました。<br>詳細はエクスプローラータブレット「<sheet DescriptionString 1320 0 24>」をご確認ください。
 #. de: <capitalize><noun-de Item 5 $n1 2 4 1></capitalize> erhalten.<br>Einzelheiten dieser inhaltsspezifischen Währung im Exotablet unter „<sheet DescriptionString 1320 0 24>“.
 #. fr: Vous avez obtenu <noun-fr Item 1 $n1 2 1> à échanger au sein de l'exploration cosmique.<br>Pour plus de détails, veuillez consulter “<sheet DescriptionString 1320 0 24>” à partir de votre tablette cosmique.
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <sheet DescriptionString 1320 0 24> — a value from a game data sheet, such as a name; sheet = DescriptionString, row = 1320, column = 0, parameter = 24 (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10870:0:5"
 msgid "You obtained <noun-en Item 3 $n1 2 1>. Further details on their use can be found under “<sheet DescriptionString 1320 0 24>” in your exotablet."
@@ -6067,8 +6067,8 @@ msgstr "Не удалось открыть стелу рейтинга «К зв
 #. macro: <kilo $n1 ","> — a number with a thousands separator; value = number parameter 1, separator = , (game data: keep it; it may move or repeat)
 #. macro: <if ($n3 > 0)>(+<num $n3>)</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 3 > 0 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <num $n3> — a number; value = number parameter 3 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 1 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10872:0:5"
 msgid "You obtain <if ($n1 > 1)><kilo $n1 \",\"><if ($n3 > 0)>(+<num $n3>)</if> <noun-en Item 3 $n2 2 1><else><noun-en Item 1 $n2 1 1></if>."
 msgstr "Получено: <sheet Item $n2 0><if ($n1 > 1)> × <kilo $n1 \",\"><if ($n3 > 0)>(+<num $n3>)</if><else></if>"
@@ -6080,8 +6080,8 @@ msgstr "Получено: <sheet Item $n2 0><if ($n1 > 1)> × <kilo $n1 \",\"><i
 #. macro: <kilo $n1 ","> — a number with a thousands separator; value = number parameter 1, separator = , (game data: keep it; it may move or repeat)
 #. macro: <if ($n3 > 0)>(+<num $n3>)</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 3 > 0 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <num $n3> — a number; value = number parameter 3 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 1 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10873:0:5"
 msgid "You obtain <if ($n1 > 1)><kilo $n1 \",\"><if ($n3 > 0)>(+<num $n3>)</if> <noun-en Item 3 $n2 2 1><else><noun-en Item 1 $n2 1 1></if>."
 msgstr "Получено: <sheet Item $n2 0><if ($n1 > 1)> × <kilo $n1 \",\"><if ($n3 > 0)>(+<num $n3>)</if><else></if>"
@@ -6140,7 +6140,7 @@ msgstr "В журнал миссий внесено выполнение зад�
 #. ja: <sheet Item $n1 0>は所持数の上限に達しているため、受け取れない分がありました。
 #. de: Du konntest nicht alle <noun-de Item 5 $n1 2 4 1> erhalten, da du die Obergrenze erreicht hast.
 #. fr: La limite maximale transportable <noun-fr Item 8 $n1 2 1> ayant été atteinte, une partie n'a pas pu être récupérée.
-#. macro: <noun-en Item 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10880:0:5"
 msgid "Please be advised all of <noun-en Item 2 $n1 2 1> could not be accepted. You cannot carry any more."
 msgstr "Не удалось принять все предметы «<sheet Item $n1 0>»: достигнут предел количества"
@@ -6166,12 +6166,12 @@ msgstr "Работы над проектом завершены"
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>obtain<else>obtains</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n2 == 1)><noun-en Item 1 $n1 1 1><else><num $n2> <noun-en Item 3 $n1 $n2 1></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 == 1 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 $n2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 $n2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10883:0:5"
 msgid "<capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> <if ($gs1 == $gs2)>obtain<else>obtains</if> <if ($n2 == 1)><noun-en Item 1 $n1 1 1><else><num $n2> <noun-en Item 3 $n1 $n2 1></if>."
 msgstr "<if ($gs1 == $gs2)>Получено:<else><capitalize><if $gn7><noun-en ObjStr 3 $gn7 1 1><else>{$gs2}</if></capitalize> получает:</if> <sheet Item $n1 0><if ($n2 > 1)> × <num $n2></if>"
@@ -6264,8 +6264,8 @@ msgstr "Не удалось подать заявку: у вас нет тало
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en EObj 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en EObj 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10895:0:5"
 msgid "<capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> completed the task. Seek out another <noun-en EObj 3 $n1 1 1> and ensure it's duly charged."
 msgstr "<capitalize><if ($gs1 == $gs2)>Вы выполнили задание<else><if $gn7><noun-en ObjStr 3 $gn7 1 1><else>{$gs2}</if> <if $gn7><if \"<sheet BNpcName $gn7 6>\">выполнила<else>выполнил</if><else><if $gn5>выполнила<else>выполнил</if></if> задание</if></capitalize>. Найдите другое <noun-en EObj 3 $n1 1 1> и зарядите его"
@@ -6273,7 +6273,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы выполнили задание<el
 #. ja: このミニローダーではないようだ。「<sheet EObj $n1 0>」を探そう。
 #. de: Dieser Energievorrat ist ungeeignet für den Minimecha. Suche <noun-de EObj 1 $n1 1 4 1>.
 #. fr: Ce n'est pas le bon ouvrier cosmique. Cherchez plutôt <noun-fr EObj 1 $n1 1 1>.
-#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"mini rover":"4f2fefdb5483"}
 msgctxt "LogMessage:10896:0:5"
 msgid "This is not the mini rover you're looking for. Seek <noun-en EObj 2 $n1 1 1> elsewhere."
@@ -6296,7 +6296,7 @@ msgstr "Эту запись можно просмотреть только в т
 #. ja: 所持品に空きがないため、<sheet Item $n1 0>を入手できませんでした。
 #. de: <capitalize><noun-de Item 1 $n1 1 1 1></capitalize> konnte nicht aufgenommen werden, da dir der Platz im Inventar ausgegangen ist.
 #. fr: Impossible d'obtenir <noun-fr Item 2 $n1 1 1>. Votre inventaire est plein.
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10899:0:5"
 msgid "Unable to obtain <noun-en Item 2 $n1 1 1>. Insufficient inventory space."
 msgstr "В инвентаре нет места. Не удалось получить: <sheet Item $n1 0>"
@@ -6324,7 +6324,7 @@ msgstr "В отряде есть участники, которые впервы
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
 #. macro: <if ($n2 <= 1)>member<else>members</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 <= 1 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n2 <= 1)>was<else>were</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 <= 1 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Party":"66ce98c91d3e"}
 msgctxt "LogMessage:10902:0:5"
 msgid "<num $n2> party <if ($n2 <= 1)>member<else>members</if> <if ($n2 <= 1)>was<else>were</if> new to this duty upon its completion. A bonus <noun-en Item 3 $n1 1 1> has been added to the rewards."
@@ -6337,7 +6337,7 @@ msgstr "Впервые прошли эту миссию: <num $n2>. К нагр�
 #. macro: <if ($n2 <= 1)>member<else>members</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 <= 1 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n2 <= 1)>was<else>were</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 <= 1 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <num $n3> — a number; value = number parameter 3 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Party":"66ce98c91d3e"}
 msgctxt "LogMessage:10903:0:5"
 msgid "<num $n2> party <if ($n2 <= 1)>member<else>members</if> <if ($n2 <= 1)>was<else>were</if> new to this duty upon its completion. A bonus of <num $n3> <noun-en Item 3 $n1 2 1> has been added to the rewards."
@@ -6349,7 +6349,7 @@ msgstr "Впервые прошли эту миссию: <num $n2>. К нагр�
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
 #. macro: <if ($n2 <= 1)>member<else>members</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 <= 1 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n2 <= 1)>was<else>were</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 <= 1 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Party":"66ce98c91d3e"}
 msgctxt "LogMessage:10904:0:5"
 msgid "<num $n2> party <if ($n2 <= 1)>member<else>members</if> <if ($n2 <= 1)>was<else>were</if> new to this duty upon its completion. However, no <noun-en Item 3 $n1 1 1> has been added to the rewards."
@@ -6443,9 +6443,9 @@ msgstr "Похоже, телепорт наверх не работает..."
 #. de: Du überreichst <if ($n2 == 1)><noun-de Item 1 $n1 1 4 1><else><num $n2> <noun-de Item 5 $n1 2 4 1></if>.
 #. fr: Vous donnez <num $n2> <noun-fr Item 12 $n1 $n2 1>.
 #. macro: <if ($n2 == 1)><noun-en Item 1 $n1 1 1><else><num $n2> <noun-en Item 3 $n1 $n2 1></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 == 1 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 $n2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 $n2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10920:0:5"
 msgid "You hand over <if ($n2 == 1)><noun-en Item 1 $n1 1 1><else><num $n2> <noun-en Item 3 $n1 $n2 1></if>."
 msgstr "Передано: <sheet Item $n1 0><if ($n2 == 1)><else> × <num $n2></if>"
@@ -6462,9 +6462,9 @@ msgstr "Вы передаёте <kilo $n1 \"<nbsp>\"> гил"
 #. de: Du erhältst <if ($n2 == 1)><noun-de Item 1 $n1 1 4 1><else><num $n2> <noun-de Item 5 $n1 2 4 1></if>.
 #. fr: Vous recevez <num $n2> <noun-fr Item 12 $n1 $n2 1>.
 #. macro: <if ($n2 == 1)><noun-en Item 1 $n1 1 1><else><num $n2> <noun-en Item 3 $n1 $n2 1></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 == 1 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 $n2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 $n2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = number parameter 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10922:0:5"
 msgid "You receive <if ($n2 == 1)><noun-en Item 1 $n1 1 1><else><num $n2> <noun-en Item 3 $n1 $n2 1></if>."
 msgstr "Получено: <sheet Item $n1 0><if ($n2 == 1)><else> × <num $n2></if>"
@@ -6519,7 +6519,7 @@ msgstr "Победа над чудовищами придала вам боев�
 #. ja: 「<sheet EObj $n1 0>」を探し、エネルギータンクを取り外そう。
 #. de: <capitalize><noun-de EObj 1 $n1 1 4 1></capitalize> finden und den Energievorrat entfernen.
 #. fr: Trouvez <noun-fr EObj 1 $n1 1 1> et retirez son réservoir d'énergie.
-#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10929:0:5"
 msgid "Seek out <noun-en EObj 2 $n1 1 1> and retrieve its battery pack."
 msgstr "Найдите объект «<noun-en EObj 3 $n1 1 1>» и извлеките аккумулятор"
@@ -6527,7 +6527,7 @@ msgstr "Найдите объект «<noun-en EObj 3 $n1 1 1>» и извлек
 #. ja: 「<sheet EObj $n1 0>」で充填しよう。
 #. de: An <noun-de EObj 1 $n1 1 3 1> laden.
 #. fr: Rechargez le réservoir à <noun-fr EObj 1 $n1 1 1>.
-#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10930:0:5"
 msgid "Charge the battery at <noun-en EObj 2 $n1 1 1>."
 msgstr "Зарядите аккумулятор у объекта «<noun-en EObj 3 $n1 1 1>»"
@@ -6535,7 +6535,7 @@ msgstr "Зарядите аккумулятор у объекта «<noun-en EOb
 #. ja: 充填したエネルギータンクを「<sheet EObj $n1 0>」に取り付けよう。
 #. de: Den geladenen Energievorrat an <noun-de EObj 1 $n1 1 3 1> anbringen.
 #. fr: Replacez le réservoir d'énergie plein dans <noun-fr EObj 2 $n1 1 1>.
-#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en EObj 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = EObj, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Return":"238a1989fdee"}
 msgctxt "LogMessage:10931:0:5"
 msgid "Return the charged battery pack to <noun-en EObj 2 $n1 1 1>."
@@ -6611,7 +6611,7 @@ msgstr "Охладите расплавленное стекло патрона�
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"refrigeration station":"46bfe4d0cc76"}
 msgctxt "LogMessage:10940:0:5"
 msgid "<capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> completed the task. Procure additional cartridges from refrigeration stations."
@@ -6711,7 +6711,7 @@ msgstr "Вы не в скафандре для озеленения космос
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>gain<else>gains</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <kilo $n2 ","> — a number with a thousands separator; value = number parameter 2, separator = , (game data: keep it; it may move or repeat)
 #. macro: <if ($n3 == 0)><else>(+<num $n3>%)</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 3 == 0 (condition: may be reworded, restructured, added, or dropped)
@@ -6727,7 +6727,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы<else><if $gn7><noun-en ObjStr 3 $gn7
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>gain<else>gains</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <kilo $n2 ","> — a number with a thousands separator; value = number parameter 2, separator = , (game data: keep it; it may move or repeat)
 #. macro: <if ($n3 == 0)><else>(+<num $n3>%)</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 3 == 0 (condition: may be reworded, restructured, added, or dropped)
@@ -6744,7 +6744,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы<else><if $gn7><noun-en ObjStr 3 $gn7
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>lose<else>loses</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <kilo $n2 ","> — a number with a thousands separator; value = number parameter 2, separator = , (game data: keep it; it may move or repeat)
 #. macro: <if (exp == 1)>point<else>points</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = exp == 1 (condition: may be reworded, restructured, added, or dropped)
@@ -6758,7 +6758,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы теряете<else><if $gn7><noun-e
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>attain<else>attains</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <num $n1> — a number; value = number parameter 1 (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10955:0:5"
@@ -6771,7 +6771,7 @@ msgstr "Повышение уровня знаний! <capitalize><if ($gs1 == $
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>drop<else>drops</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <num $n1> — a number; value = number parameter 1 (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10956:0:5"
@@ -6784,7 +6784,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы опускаетесь<else><if $gn7
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>attain<else>attains</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <sheet MKDSupportJob $n1 0> — a value from a game data sheet, such as a name; sheet = MKDSupportJob, row = number parameter 1, column = 0 (game data: keep it; it may move or repeat)
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
@@ -6798,7 +6798,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы достигаете<else><if $gn7><
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>change<else>changes</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <sheet MKDSupportJob $n1 0> — a value from a game data sheet, such as a name; sheet = MKDSupportJob, row = number parameter 1, column = 0 (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10958:0:5"
@@ -6811,7 +6811,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы переключаетесь<else><i
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>have<else>has</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <sheet MKDSupportJob $n1 0> — a value from a game data sheet, such as a name; sheet = MKDSupportJob, row = number parameter 1, column = 0 (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10959:0:5"
@@ -6914,7 +6914,7 @@ msgstr "Сейчас нельзя сменить фантомную профес
 #. macro: <capitalize><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($gs1 == $gs2)>have<else>has</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 # aeria-terms: {"Battle":"6b90e6bb1791","High":"b74304021aac"}
 msgctxt "LogMessage:10971:0:5"
@@ -6927,7 +6927,7 @@ msgstr "<capitalize><if ($gs1 == $gs2)>Вы охвачены<else><if $gn7><noun
 #. macro: <if ($gs1 == $gs2)>your<else><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if>'s</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global text 1 (the name of the player character) == global text 2 (the name of the person or thing a message is about, such as who joins the party; it is the player character when it equals $gs1) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player) (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en ObjStr 2 $gn7 1 1> — an English noun from a game data sheet, with article and number; sheet = ObjStr, form = 2, row = global number 7 (the ObjStr row of what $gs2 names when it is not a player, such as a character or an object; 0 for a player), count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"knowledge crystal":"bb5a871907c0"}
 msgctxt "LogMessage:10972:0:5"
 msgid "The knowledge crystal resonates with <if ($gs1 == $gs2)>your<else><if ($gs1 == $gs2)>you<else><if $gn7><noun-en ObjStr 2 $gn7 1 1><else>{$gs2}</if></if>'s</if> phantom action!"
@@ -7014,7 +7014,7 @@ msgstr "Ярость полумесячного берсерка достигл�
 #. ja: 魔道通路を開放した。<br><sheet PlaceName $n1 0>
 #. de: <capitalize><sheet PlaceName $n1 8 3></capitalize> kann nun bereist werden.
 #. fr: Vous vous êtes <if $gn4>harmonisée<else>harmonisé</if> avec l'éthérite ancienne “<sheet PlaceName $n1 0>”.
-#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10983:0:5"
 msgid "You now have access to <noun-en PlaceName 2 $n1 2 1>."
 msgstr "Теперь вам доступна область «<sheet PlaceName $n1 0>»"
@@ -7071,8 +7071,8 @@ msgstr "Вы чувствуете что-то очень далеко на <swit
 #. de: <capitalize><noun-de BNpcName 2 $n1 1 1 1></capitalize> bettelt um ein Elixier! Gib ihm <noun-de EventItem 1 $n2 1 4 1> und lass dir einen Schatz zeigen!
 #. fr: Le <noun-fr BNpcName 12 $n1 1 1> réclame des élixirs<nbsp>! Donnez-lui <noun-fr Item 1 $n2 2 1> pour qu'il vous guide jusqu'à son trésor<nbsp>!
 #. macro: <capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en EventItem 1 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = EventItem, form = 1, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en EventItem 1 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = EventItem, form = 1, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Treasure":"e1db39864450"}
 msgctxt "LogMessage:10990:0:5"
 msgid "<capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> seems to be thirsty for elixir. Use <noun-en EventItem 1 $n2 1 1> to slake its thirst and discover the whereabouts of treasure."
@@ -7081,7 +7081,7 @@ msgstr "<capitalize><noun-en BNpcName 3 $n1 1 1></capitalize>, похоже, х�
 #. ja: <sheet BNpcName $n1 0>を見失ってしまった……
 #. de: Du hast <noun-de BNpcName 2 $n1 1 4 1> aus den Augen verloren.
 #. fr: Vous avez perdu de vue <noun-fr BNpcName 2 $n1 1 1>...
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10991:0:5"
 msgid "You lose sight of <noun-en BNpcName 2 $n1 1 1>..."
 msgstr "Вы потеряли из виду <noun-en BNpcName 3 $n1 1 1>..."
@@ -7090,7 +7090,7 @@ msgstr "Вы потеряли из виду <noun-en BNpcName 3 $n1 1 1>..."
 #. de: <capitalize><noun-de BNpcName 2 $n1 1 3 1></capitalize> ist die Puste ausgegangen.
 #. fr: Le <noun-fr BNpcName 12 $n1 1 1> est à bout de forces...
 #. macro: <capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "LogMessage:10992:0:5"
 msgid "<capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> is too injured to continue."
 msgstr "<capitalize><noun-en BNpcName 3 $n1 1 1></capitalize> слишком сильно пострадал и не может продолжать"
@@ -7106,7 +7106,7 @@ msgstr "Сундук таинственным образом исчез"
 #. de: <capitalize><noun-de BNpcName 2 $n1 1 1 1></capitalize> verrät dir den Ort eines zweiten Schatzes!
 #. fr: Le <noun-fr BNpcName 12 $n1 1 1> veut vous indiquer l'emplacement d'un second trésor<nbsp>!
 #. macro: <capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en BNpcName 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = BNpcName, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"treasure coffer":"d9ce7afb173b"}
 msgctxt "LogMessage:10994:0:5"
 msgid "<capitalize><noun-en BNpcName 2 $n1 1 1></capitalize> seems willing to guide you to another treasure coffer."

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: <ui-color 508><ui-edge-color 509>特殊ルール： レベルアジャスト受注クラス・ジョブ制限</ui-edge-color></ui-color><br>※本クエストは受注時のクラスでのみ進行します。<br><br>ホーパーズ・ホールドのマネージングウェイは、新商品の開発を依頼したいようだ。
@@ -58,8 +58,8 @@ msgstr "Поговорить с Взбудораженным лопоррито�
 #. kind: objective
 #. macro: <if ($n4 == 9)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the excitable Loporrit</if><else><if ($n4 == 10)><if… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 9 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the excitable Loporrit</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 < number parameter 2 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($n4 == 10)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the excitable Loporrit</if><else><if ($n4 == 11)><i… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 11)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the excitable Loporrit</if><else><if ($n4 == 8)><if… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 11 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 8)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to the excitable Loporrit</if><else><if ($n4 == 12)><if… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 8 (condition: may be reworded, restructured, added, or dropped)
@@ -133,13 +133,13 @@ msgctxt "quest/046/BanLop105_04691:TEXT_BANLOP105_04691_WORKINGSUPPORTER_000_005
 msgid "\\<blip> Please state your request."
 msgstr "<i>Бип!</i> Озвучьте запрос."
 
-# aeria-name-cases: 6fc7e2931d35 full=nom
 #. ja: おおっ、記念品を製作してくれるんだね！？<br>君が作ったことにこそ価値があるわけだから、<br>是非ともその腕を振るってよ！
 #. de: Vielen Dank, dass du uns hilfst, das ist bitter nötig! Ein Produkt, das nicht nur deinen Namen trägt, sondern auch von dir hergestellt wurde, <i>muss</i> sich einfach gut verkaufen!
 #. fr: Ah, vous venez pour la fabrication de souvenirs, pas vrai ? C'est super sympa d'avoir accepté ! Après tout, ils n'ont de valeur que si c'est vous qui les confectionnez, alors ne boudez pas votre plaisir !
 #. speaker: LOPORRIT04691
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
 #. macro: <if $gn4>miss<else>sir</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 4 (1 when the player character is female, 0 when male) (condition: may be reworded, restructured, added, or dropped)
+# aeria-name-cases: 6fc7e2931d35 full=nom
 msgctxt "quest/046/BanLop105_04691:TEXT_BANLOP105_04691_LOPORRIT04691_000_010:1"
 msgid "Oooh! <string $gs1>, welcome, welcome! You've come to make some memorabilia for us, yes? It's an honor to assist you, <if $gn4>miss<else>sir</if>."
 msgstr "О-о! <string $gs1>, добро пожаловать! Вы пришли изготовить для нас сувениры? Для меня честь помочь вам, <if $gn4>сударыня<else>сударь</if>."
@@ -239,24 +239,24 @@ msgctxt "quest/046/BanLop105_04691:TEXT_BANLOP105_04691_LOPORRIT04691_000_030:1"
 msgid "Are you finished? Can I see?"
 msgstr "Вы закончили? Можно взглянуть?"
 
-# aeria-name-cases: 23e823281d2e full=gen
 #. ja: これは素晴らしい、君の銘に恥じない逸品だね！<br>こちらから、ショッピング・ステーションに納品しておくから、<br>「マネージングウェイ」に報告を頼むよ。
 #. de: W-Wahnsinn! Wenn <i>das</i> nicht zum Verkaufsschlager wird, dann fress ich eine faule Möhre! Ich werde dafür sorgen, dass die Ware sogleich in die Verkaufsregale kommt. Und du richtest bitte Managingway aus, die Krimskrams-Boutique solle sich auf einen Kundenansturm gefasst machen!
 #. fr: Ouah, quelle merveille ! Y a pas à dire, vous avez un sacré talent ! Je vais me charger d'envoyer tout ça au stock de la boutique, je vous laisse informer Managingway du résultat.
 #. speaker: LOPORRIT04691
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 23e823281d2e full=gen
 # aeria-terms: {"Managingway":"7127968d32a4"}
 msgctxt "quest/046/BanLop105_04691:TEXT_BANLOP105_04691_LOPORRIT04691_000_031:1"
 msgid "Oh, how lovely! An item worthy of <string $gs1>'s name. I'll go and stock these in the shopping station straightaway─the others will riot when they see! Perhaps literally, now that I think about it. Oh dear... Er, Managingway should have your compensation waiting for you."
 msgstr "Ой, как красиво! Такая вещь достойна имени <string $gs1>. Сейчас же отнесу сувениры в торговую станцию — остальные будут в восторге! Хотя, если подумать, могут и устроить бунт. Ой... Кхм, Мэниджингвей уже приготовил вам награду."
 
-# aeria-name-cases: 6cb4691270fa first=nom
 #. ja: ご協力、ありがとうございます！<br><sheet Item 38859 0>は、レポリットみんなが欲しがるので、<br>飛ぶように売れることでしょう。
 #. de: Coiningway hat sich gefreut wie ein Schneehase! Die Loporrit werden sich bestimmt um dein Produkt reißen.
 #. fr: Je vois que vous avez rempli votre tâche. Merci encore pour vos efforts ! Tous mes camarades rêvent d'avoir un bibelot qui porte votre nom, alors je suis certain qu'ils vont se vendre comme des petites carottes !
 #. speaker: MANAGINGWAY
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 6cb4691270fa first=nom
 msgctxt "quest/046/BanLop105_04691:TEXT_BANLOP105_04691_MANAGINGWAY_000_040:1"
 msgid "Thank you for your cooperation, <split \" \" 1><string $gs1></split>. For all the help and hope you've given us, I am sure those mementos will be our shopping station's best seller."
 msgstr "Спасибо за помощь, <split \" \" 1><string $gs1></split>. Уверен, что эти сувениры станут хитом нашей торговой станции и оправдают все возложенные на них надежды!"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: おや、新顔さんカナ……？<br>まずはサーチングウェイから、話を聞いてくるといいっショ～！
@@ -178,7 +178,7 @@ msgstr "Знаю, работы много, но подумайте, что по�
 #. de: Forschung für die <sheet WKSCosmoToolName $n1 0> wird eingereicht und <noun-de Item 2 $n2 1 1 1> verstärkt.<br><if ($n3 > 0)><else><ui-color 508><ui-edge-color 509>Nach der Verstärkung übersteigt die Aus<shy>rüstungs<shy>stufe die Stufe deines Charakters. Ausrüstung kann eventuell nicht angelegt werden.</ui-edge-color></ui-color><br></if><ui-color 506><ui-edge-color 507>Die aktuelle Synthesestufe gehen dabei verloren.</ui-edge-color></ui-color><br>Trotzdem fortfahren?<br>
 #. fr: Transmettre la recherche “<sheet WKSCosmoToolName $n1 0>” et renforcer <noun-fr Item 2 $n2 1 1> ?<br><br><if ($n3 > 0)><else><ui-color 508><ui-edge-color 509>Le niveau de l'équipement après amélioration étant plus élevé que le vôtre, vous ne pourrez pas l'équiper im<shy>mé<shy>dia<shy>te<shy>ment.</ui-edge-color></ui-color><br></if><ui-color 506><ui-edge-color 507>Le taux de symbiose de l'équipement sera réinitialisé.</ui-edge-color></ui-color>
 #. macro: <sheet WKSCosmoToolName $n1 0> — a value from a game data sheet, such as a name; sheet = WKSCosmoToolName, row = number parameter 1, column = 0 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <br> — a line break (may be added or dropped)
 #. macro: <if ($n3 > 0)><else><ui-color 508><ui-edge-color 509>Upon enhancement, level requirement may exceed current character level.</ui-edge-color></ui-color><br></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 3 > 0 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <ui-color 508> — text color from the UIColor sheet; </ui-color> restores the previous color; color = 508 (formatting: may be added, dropped, or moved; close what you open, as the source does)
@@ -222,7 +222,7 @@ msgstr "Не удалось получить предмет: в инвентар
 #. ja: おや……？<br>「<sheet Item $n1 0>」は装備中みたいっショ！<br>装備を外してから、もう一度来てくれるカナ～？
 #. de: Was seh ich denn da? Du trägst <noun-de Item 2 $n1 1 4 1> ja gerade! Komm doch bitte wieder, sobald das nicht mehr so ist, ja?
 #. fr: Hm ? Z'êtes équipé<if $gn4>e</if> de votre <noun-fr Item 12 $n1 1 1>, on dirait ! Revenez me voir quand vous aurez fini de l'utiliser !
-#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/009/CtsWksSdgAttendant_00920:TEXT_CTSWKSSDGATTENDANT_00920_RESEARCHINGWAY_100_007:1"
 msgid "Your <noun-en Item 3 $n1 1 1>? I'll need to wait until you've finished using it."
 msgstr "<noun-en Item 3 $n1 1 1>? Подождите, пока вы закончите им пользоваться."

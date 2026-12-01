@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: <ui-color 508><ui-edge-color 509>特殊ルール： レベルアジャスト受注クラス・ジョブ制限</ui-edge-color></ui-color><br>※本クエストは受注時のクラスでのみ進行します。<br><br>雪守の塚屋のヴヤーグーは、キーカーリャー造りを支えたいようだ。
@@ -58,8 +58,8 @@ msgstr "Поговорите с Зархоркуром в Зиргорте с р
 #. kind: objective
 #. macro: <if ($n4 == 9)><if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the tool supplier</if><else><if ($n4 == 10)><if ($n1… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 9 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the tool supplier</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 < number parameter 2 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 1 $n5 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 5, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n5 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n5 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 5, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n5 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($n4 == 10)><if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the tool supplier</if><else><if ($n4 == 11)><if ($n… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 11)><if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the tool supplier</if><else><if ($n4 == 8)><if ($n1… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 11 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 8)><if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the tool supplier</if><else><if ($n4 == 12)><if ($n1… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 8 (condition: may be reworded, restructured, added, or dropped)
@@ -212,13 +212,13 @@ msgctxt "quest/053/BanYok127_05362:TEXT_BANYOK127_05362_VUYARGUR_000_025:1"
 msgid "You say you were surprised by the passion of our worker? Well, when presented with such exquisite tools as the ones you made, who wouldn't get excited?"
 msgstr "Говорите, наш работник так обрадовался? Ещё бы! Кто не придёт в восторг от таких чудесных инструментов?"
 
-# aeria-name-cases: f7ea7e1e7e66 first=nom
 #. ja: よく使う品が上質だと、酒造場の皆も一層力を発揮できますよ。<br>また新しいものが必要なときは、<br>ぜひご協力いただけると助かります。
 #. de: Wenn alles in der Brennerei reibungslos funktioniert, können alle Mitarbeitenden ungestört ihrer Arbeit nachgehen und ihr Bestes geben. Wir würden uns sehr freuen, wenn du uns auch weiterhin dabei unterstützen würdest!
 #. fr: Si la distillerie fonctionne comme nous l'espérons, nous aurons besoin TÔT OU TARD de nouveaux ustensiles de qualité. Tu peux être <if $gn4>sûre<else>sûr</if> que nous ferons encore appel à toi<nbsp>!
 #. speaker: VUYARGUR
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: f7ea7e1e7e66 first=nom
 # aeria-terms: {"Kirkahryar House":"8ff9110949ad"}
 msgctxt "quest/053/BanYok127_05362:TEXT_BANYOK127_05362_VUYARGUR_000_026:1"
 msgid "The instruments we use most often should be of the highest quality. That will allow everyone at the kirkahryar house to make a libation worthy of our sacred ritual. May we depend on you again, <split \" \" 1><string $gs1></split>."

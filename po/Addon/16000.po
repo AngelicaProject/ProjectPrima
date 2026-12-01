@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: MGFを集めて豪華賞品と交換しよう！
@@ -3316,7 +3316,7 @@ msgstr "Запись «<sheet MKDLore $n1 5>» добавлена<br>в окку
 #. de: Wähle, wie viele <noun-de Item 5 $n1 2 4 1> du <if ($n2 > 0)>hinzufügen<else>darbieten</if> möchtest. Wenn mindestens 24 Spieler ein Arkansiegel darbieten, wird das Transport-Äthergramm aktiviert. <ui-color 506><ui-edge-color 507>Es gibt Plätze für maximal 48 Spieler. Teilnehmer mit den meisten dargebotenen Siegeln werden priorisiert.</ui-edge-color></ui-color>
 #. fr: Choisissez le nombre de sceaux arcaniques à offrir.<br><ui-color 506><ui-edge-color 507>* Téléportation possible à partir de 24 offres<br>* Si plus de 48 offres, priorité aux meilleures offres<br>* Si nécessaire, tirage au sort pour départager les offres identiques</ui-edge-color></ui-color>
 #. macro: <if ($n2 > 0)>additional offering<else>offering</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 2 > 0 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <br> — a line break (may be added or dropped)
 #. macro: <ui-color 506> — text color from the UIColor sheet; </ui-color> restores the previous color; color = 506 (formatting: may be added, dropped, or moved; close what you open, as the source does)
 #. macro: <ui-edge-color 507> — text outline color from the UIColor sheet; </ui-edge-color> restores the previous color; color = 507 (formatting: may be added, dropped, or moved; close what you open, as the source does)
@@ -4319,7 +4319,7 @@ msgstr "Журнал рецептов космоса"
 #. macro: <if "<sheet PlaceName $n1 1>"><switch "<sheet PlaceName $n1 1>"><case>in <case>on </switch><else>at </if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = text with macros (condition: may be reworded, restructured, added, or dropped)
 #. macro: <sheet PlaceName $n1 1> — a value from a game data sheet, such as a name; sheet = PlaceName, row = number parameter 1, column = 1 (game data: keep it; it may move or repeat)
 #. macro: <switch "<sheet PlaceName $n1 1>"><case>in <case>on </switch> — shows the case whose position equals the value: the first <case> for 1, the second for 2, …; value = text with macros (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"Cosmic Research":"92ef0ecd8d5e"}
 msgctxt "Addon:16814:0:0"
 msgid "Unlock Cosmic Research by speaking with <sheet ENpcResident $n2 0> <if \"<sheet PlaceName $n1 1>\"><switch \"<sheet PlaceName $n1 1>\"><case>in <case>on </switch><else>at </if><noun-en PlaceName 2 $n1 2 1>."
@@ -4435,7 +4435,7 @@ msgstr "Подать заявку"
 #. fr: Les bons d'inscription peuvent être obtenus<br>en vous adressant à <sheet ENpcResident $n2 0> en échange <noun-fr Item 8 $n1 2 1>.
 #. macro: <sheet ENpcResident $n2 0> — a value from a game data sheet, such as a name; sheet = ENpcResident, row = number parameter 2, column = 0 (game data: keep it; it may move or repeat)
 #. macro: <br> — a line break (may be added or dropped)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:16830:0:0"
 msgid "Pilot applications can be obtained from <sheet ENpcResident $n2 0><br>by exchanging <noun-en Item 3 $n1 2 1>."
 msgstr "Получить билет на участие можно у персонажа <sheet ENpcResident $n2 0><br>в обмен на предмет «<noun-en Item 3 $n1 2 1>»."
@@ -4536,7 +4536,7 @@ msgstr "За поддержку механоопераций вы получае
 #. de: Einsatzort: <sheet PlaceName $n1 0>
 #. fr: Lieu d'in<shy>ter<shy>ven<shy>tion : <sheet PlaceName $n1 0>
 #. macro: <title-case><noun-en PlaceName 2 $n1 2 1></title-case> — the content with every word capitalized (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:16845:0:0"
 msgid "Location: <title-case><noun-en PlaceName 2 $n1 2 1></title-case>"
 msgstr "Место: <capitalize><sheet PlaceName $n1 0></capitalize>"
@@ -5106,7 +5106,7 @@ msgstr "Начать"
 #. de: <kilo $n2 "."> <sheet Item $n1 0> verwenden, um dich noch einmal am Kosmo-Glück zu versuchen?<br>(<sheet Item $n1 0> in Besitz: <kilo $n3 ".">)
 #. fr: Voulez-vous dépenser <kilo $n2 "<nbsp>"> <noun-fr Item 12 $n1 2 1> pour retenter votre chance à la Roue de la fortune cosmique ?<br>[<capitalize><noun-fr Item 12 $n1 2 1></capitalize> possédés : <kilo $n3 "<nbsp>">]
 #. macro: <kilo $n2 ","> — a number with a thousands separator; value = number parameter 2, separator = , (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <br> — a line break (may be added or dropped)
 #. macro: <kilo $n3 ","> — a number with a thousands separator; value = number parameter 3, separator = , (game data: keep it; it may move or repeat)
 msgctxt "Addon:16915:0:0"
@@ -5240,7 +5240,7 @@ msgstr "Заявка пилота: ожидание"
 #. ja: <sheet Item $n1 0>を消費して、<br>もう一度コスモフォーチュン・ビッグバンに挑戦しますか？<br>[所持チケット数：<num $n2>]
 #. de: Ein <noun-de Item 5 $n1 1 4 1> verwenden, um dich noch einmal am Kosmo-Glück: Urknall zu versuchen?<br>(In Besitz: <num $n2>)
 #. fr: Voulez-vous dépenser <noun-fr Item 1 $n1 1 1> pour retenter votre chance à la Roue de la fortune - Big Bang ?<br>[Tickets Big Bang possédés<nbsp>: <num $n2>]
-#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <br> — a line break (may be added or dropped)
 #. macro: <num $n2> — a number; value = number parameter 2 (game data: keep it; it may move or repeat)
 msgctxt "Addon:16934:0:0"
@@ -5459,7 +5459,7 @@ msgstr "Нет срочных миссий."
 #. macro: <sheet ENpcResident $n2 0> — a value from a game data sheet, such as a name; sheet = ENpcResident, row = number parameter 2, column = 0 (game data: keep it; it may move or repeat)
 #. macro: <num $n3> — a number; value = number parameter 3 (game data: keep it; it may move or repeat)
 #. macro: <num $n4> — a number; value = number parameter 4 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:16964:0:0"
 msgid "Pilot applications can be obtained from <sheet ENpcResident $n2 0> (X:<num $n3> Y:<num $n4>) by exchanging <noun-en Item 3 $n1 2 1>."
 msgstr "Получить заявку пилота можно у персонажа <sheet ENpcResident $n2 0> (X:<num $n3> Y:<num $n4>) в обмен на предмет «<noun-en Item 3 $n1 2 1>»."
@@ -5736,7 +5736,7 @@ msgstr "Звёздные достижения — это успехи, кото�
 #. de: Die durchschnittliche Stufe deiner Aus<shy>rüstungs<shy>gegen<shy>stände ist unter den Voraus<shy>setzungen für diese Mission.<br><br>Für die Höchstwertung wird empfohlen, von <sheet ENpcResident $n2 0> in der <sheet PlaceName $n1 0> Ausrüstung mit der benötigten Stufe zu erwerben.
 #. fr: Votre niveau d'objet moyen étant trop bas par rapport au niveau idéal de la mission sé<shy>lec<shy>tion<shy>née, il vous sera difficile d'obtenir un rang de haut niveau. Si vous souhaitez augmenter vos chances d'atteindre le rang or, procurez-vous les équipements adaptés auprès de <sheet ENpcResident $n2 0> <sheet PlaceName $n1 8 2>.
 #. macro: <sheet ENpcResident $n2 0> — a value from a game data sheet, such as a name; sheet = ENpcResident, row = number parameter 2, column = 0 (game data: keep it; it may move or repeat)
-#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en PlaceName 2 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = PlaceName, form = 2, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "Addon:16998:0:0"
 msgid "Your item level is below average for the selected mission. To more easily achieve a Gold Star rating, you may wish to purchase gear from <sheet ENpcResident $n2 0> at <noun-en PlaceName 2 $n1 2 1>."
 msgstr "Средний уровень ваших предметов ниже требуемого для выбранной миссии. Чтобы легче получить золотую звезду, купите снаряжение у персонажа <sheet ENpcResident $n2 0> в локации «<sheet PlaceName $n1 0>»."

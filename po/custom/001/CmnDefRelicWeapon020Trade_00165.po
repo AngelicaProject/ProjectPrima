@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: 「アートマ」を用いて、お主の武器にさらなる力を与えよう！<br>お主が強化を求める「古の武器」はどれだね？<br>……さぁ、みせてみるがよい。
@@ -25,8 +25,8 @@ msgstr "Выберите реликвию для усиления."
 #. fr: <if ($n1 == 6257)>Renforcer <noun-fr Item 2 6257 1 1> et <noun-fr Item 2 6266 1 1><else>Renforcer <noun-fr Item 2 $n1 1 1></if>
 #. macro: <if ($n1 == 6257)><capitalize><noun-en Item 2 6257 1 1></capitalize> and <noun-en Item 3 6266 1 1><else><sheet Item $n1 9></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 == 6257 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <capitalize><noun-en Item 2 6257 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en Item 2 6257 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = 6257, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 6266 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 6266, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 6257 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = 6257, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 6266 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 6266, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <sheet Item $n1 9> — a value from a game data sheet, such as a name; sheet = Item, row = number parameter 1, column = 9 (game data: keep it; it may move or repeat)
 msgctxt "custom/001/CmnDefRelicWeapon020Trade_00165:TEXT_CMNDEFRELICWEAPON020TRADE_00165_MENU_CHOICES:1"
 msgid "<if ($n1 == 6257)><capitalize><noun-en Item 2 6257 1 1></capitalize> and <noun-en Item 3 6266 1 1><else><sheet Item $n1 9></if>"
@@ -43,9 +43,9 @@ msgstr "Отмена"
 #. de: <if ($n1 == 6257)><capitalize><noun-de Item 2 6257 1 4 1></capitalize> und <noun-de Item 2 6266 1 4 1> verstärken?<else><capitalize><noun-de Item 2 $n1 1 4 1></capitalize> verstärken?</if>
 #. fr: Voulez-vous renforcer <if ($n1 == 6257)><noun-fr Item 2 6257 1 1> et <noun-fr Item 2 6266 1 1><else><noun-fr Item 2 $n1 1 1></if><nbsp>?
 #. macro: <if ($n1 == 6257)><noun-en Item 2 6257 1 1> and <noun-en Item 2 6266 1 1><else><noun-en Item 2 $n1 1 1></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 == 6257 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 2 6257 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = 6257, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 6266 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = 6266, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 6257 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = 6257, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 6266 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = 6266, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/001/CmnDefRelicWeapon020Trade_00165:TEXT_CMNDEFRELICWEAPON020TRADE_00165_YESNO_MESSAGE:1"
 msgid "Have <if ($n1 == 6257)><noun-en Item 2 6257 1 1> and <noun-en Item 2 6266 1 1><else><noun-en Item 2 $n1 1 1></if> enhanced?"
 msgstr "Усилить <if ($n1 == 6257)><noun-en Item 3 6257 1 1> и <noun-en Item 3 6266 1 1><else><noun-en Item 3 $n1 1 1></if>?"
@@ -82,10 +82,10 @@ msgstr "Чтобы Джалзан усилил древнее оружие «З�
 #. ja: なお、強化したい場合は、装備を外し、<br>「アーマリーチェスト」か「所持品」に収納した状態で、<br>ジャルザーンに話しかける必要があります。
 #. de: Erkämpfe dir die Atmas und lege dann deine Waffe zurück ins Arsenal oder dein Inventar, damit Jalzahn sie für dich verstärken kann.
 #. fr: En outre, vous devez vous assurer que votre personnage n'est pas déjà équipé de l'arme en question. Si c'est le cas, retirez-la et placez-la dans votre arsenal ou votre inventaire.
-# aeria-terms: {"Jalzahn":"097577f7abd3"}
+# aeria-terms: {"Armoury Chest":"b1749dcfec83","Jalzahn":"097577f7abd3"}
 msgctxt "custom/001/CmnDefRelicWeapon020Trade_00165:TEXT_CMNDEFRELICWEAPON020TRADE_00165_SYSTEM_100_025:1"
 msgid "Furthermore, please ensure that the relic you wish to enhance is placed in your Armoury Chest or inventory before speaking with Jalzahn."
-msgstr "Перед тем как говорить с Джалзаном, положите реликвию, которую хотите усилить, в оружейный сундук или инвентарь."
+msgstr "Перед тем как говорить с Джалзаном, положите реликвию, которую хотите усилить, в Арсенал или инвентарь."
 
 #. ja: （★未使用／削除予定★）
 #. de: （★未使用／削除予定★）

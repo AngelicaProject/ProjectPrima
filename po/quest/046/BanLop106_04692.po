@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: <ui-color 508><ui-edge-color 509>特殊ルール： レベルアジャスト受注クラス・ジョブ制限</ui-edge-color></ui-color><br>※本クエストは受注時のクラスでのみ進行します。<br><br>ホーパーズ・ホールドのマネージングウェイは、ミュージキング・ステーションの電飾について思案しているようだ。
@@ -49,8 +49,8 @@ msgstr "Поговорить со Сверкающим лопорритом в �
 #. kind: objective
 #. macro: <if ($n4 == 9)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Managingway</if><else><if ($n4 == 10)><if ($n1 < $n2… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 9 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Managingway</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 < number parameter 2 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n5 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($n4 == 10)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Managingway</if><else><if ($n4 == 11)><if ($n1 < $n… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 11)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Managingway</if><else><if ($n4 == 8)><if ($n1 < $n2… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 11 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 8)><if ($n1 < $n2)>Synthesize <noun-en Item 3 $n5 2 1><else>Deliver <noun-en Item 2 $n5 2 1> to Managingway</if><else><if ($n4 == 12)><if ($n1 < $n2… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 8 (condition: may be reworded, restructured, added, or dropped)
@@ -203,13 +203,13 @@ msgctxt "quest/046/BanLop106_04692:TEXT_BANLOP106_04692_MANAGINGWAY_000_032:1"
 msgid "In addition to providing the perfect ambience in which to hop, our lighting was designed with certain symbolism in mind. The smaller lights are scattered about as stars, and the mirror balls...well, they represent Etheirys, of course!"
 msgstr "Наши огни создают идеальную атмосферу для танцев, но у них есть и особый смысл. Маленькие огоньки — это звёзды, а зеркальные шары... ну, конечно же, Этерис!"
 
-# aeria-name-cases: 994ff0679b4d first=nom
 #. ja: その輝きを、一瞬たりとも失わせないために、<br>さらにメンテナンス計画を効率化していかなければ……！<br>また困ったときは、ご協力をよろしくお願いいたししますね！
 #. de: Um eine regelmäßige Wartung kommen wir nicht herum, wenn wir auch künftig in den Genuss dieses Leuchtspektakels kommen möchten. Vielen Dank also!
 #. fr: Je tiens donc à ce qu'aucune des lumières ne s'éteigne, ne serait-ce qu'un instant ! Voilà pourquoi je dois peaufiner encore et encore ma gestion de la maintenance... Sur ce, j'espère pouvoir de nouveau compter sur vous à l'avenir !
 #. speaker: MANAGINGWAY
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 994ff0679b4d first=nom
 msgctxt "quest/046/BanLop106_04692:TEXT_BANLOP106_04692_MANAGINGWAY_000_033:1"
 msgid "Every star is precious and every light a beacon of hope. I do hope you will continue helping us preserve our little cosmos, <split \" \" 1><string $gs1></split>!"
 msgstr "Каждая звезда дорога нам, и каждый огонёк — маяк надежды. Надеюсь, вы и дальше поможете нам хранить наш маленький космос, <split \" \" 1><string $gs1></split>!"

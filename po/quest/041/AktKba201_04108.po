@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: 流星の間のアラミゴの駐在武官は、冒険者に話があるようだ。
@@ -234,12 +234,12 @@ msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_ALAMHIGOMILITARYATTACHE_
 msgid "As time is of the essence, I ask that you make your way to the Ala Mhigan Quarter and report for duty. Commander Aldynn is overseeing the hunt, and he will explain all upon your arrival. May Rhalgr grant you strength."
 msgstr "Время не ждёт. Отправляйтесь в квартал Ала Миго и доложите о прибытии. Охотой руководит командир Олдьен, он всё объяснит. Да укрепит вас Ралгр."
 
-# aeria-name-cases: ab1428c503fa full=nom
 #. ja: アラミゴの駐在武官から、お伝えしたいことがあるようです！
 #. de: <split " " 1><string $gs1></split>, ich hoffe, es geht Euch gut! Mein mhigischer Kollege möchte Euch sprechen.
 #. fr: Mon homologue mhigois voudrait s'entretenir d'un épineux sujet avec vous. Pourriez-vous lui consacrer un peu de votre temps, s'il vous plaît<nbsp>?
 #. speaker: ULDAHMILITARYATTACHE
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: ab1428c503fa full=nom
 msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_ULDAHMILITARYATTACHE_000_011:1"
 msgid "As I live and breathe, it's the great <string $gs1>! I'd love to bombard you with questions about your exploits, but my associate here would like a word with you first."
 msgstr "Да ты, никак, <if $gn4>сама<else>сам</if> <string $gs1>! Я бы с радостью засыпал тебя вопросами о твоих подвигах, но мой коллега хотел бы сперва с тобой поговорить."
@@ -262,7 +262,6 @@ msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_ULDAHMILITARYATTACHE_000
 msgid "The sultana wasted no time in extending the support of the Flames to Ala Mhigo when the blasphemy first reared its head─and it's a good thing she did!"
 msgstr "Султана не стала медлить и сразу же отправила Пламя на помощь Ала Миго, едва появилось богохульство. И хорошо, что отправила!"
 
-# aeria-name-cases: d05730ea4043 family=nom
 #. ja: あっ、<split " " 1><string $gs1></split>さんですね。<br>連絡を受けてお待ちしておりました！
 #. de: Du bist <split " " 1><string $gs1></split>, richtig? Wir haben dich erwartet.
 #. fr: <split " " 1><string $gs1></split><nbsp>!? <if ($gn11 < 12)><if ($gn11 < 4)>Bonsoirrr<else>Bonjourrr</if><else><if ($gn11 < 17)>Bonjourrr<else>Bonsoirrr</if></if><nbsp>! Nous attendions votre venue avec impatience<nbsp>!
@@ -270,6 +269,7 @@ msgstr "Султана не стала медлить и сразу же отп�
 #. macro: <if $gn4>Mistress<else>Master</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 4 (1 when the player character is female, 0 when male) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <split " " 2><string $gs1></split> — the last name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: d05730ea4043 family=nom
 msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_LIVERATIONARMY_000_020:1"
 msgid "Ah, <if $gn4>Mistress<else>Master</if> <split \" \" 2><string $gs1></split>. We were told you were on your way, but this is even quicker than expected."
 msgstr "А, <if $gn4>госпожа<else>господин</if> <split \" \" 2><string $gs1></split>. Нам сообщили, что вы уже в пути, но вы добрались куда быстрее, чем мы ожидали."
@@ -505,13 +505,13 @@ msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_INJUREDSOLDIERA_000_050:
 msgid "Gods be good! I feel reborn!"
 msgstr "Боги милостивы! Будто <if $gn4>заново родилась<else>заново родился</if>!"
 
-# aeria-name-cases: 853a3f8d9fef first=nom
 #. ja: あのう、<split " " 1><string $gs1></split>さんですよね？<br>あなたが戦場に立つ姿をみて、解放軍に志願したんです！<br>治療していただけて、光栄です……！
 #. de: Du bist <split " " 1><string $gs1></split>, nicht wahr? Ich<nbsp>... ich bewundere dich sehr. Wegen dir bin ich damals der Be<shy>freiungs<shy>armee beigetreten. Ich fühle mich sehr geehrt, dass ausgerechnet du mich geheilt hast.
 #. fr: V-vous êtes <split " " 1><string $gs1></split>, <string $gs1>, pas vrai<nbsp>? Mes blessures sont un mal pour un bien, alors. Elles m'auront permis de rencontrer mon idole. Je vous ai vu<if $gn4>e</if> vous battre lors de la libération. C'est vous qui m'avez inspiré l'idée de rejoindre l'armée mhigoise<nbsp>! J'espère ne pas vous décevoir<nbsp>!
 #. speaker: INJUREDSOLDIERA
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 853a3f8d9fef first=nom
 # aeria-terms: {"hold":"4662ae098b11","the Resistance":"1ff5b6ee910f"}
 msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_INJUREDSOLDIERA_000_051:1"
 msgid "Hold on... You're <split \" \" 1><string $gs1></split>, aren't you? I can't believe it! You're the one who inspired me to join the Resistance in the first place, and now you've come to save me in my hour of need. I'll never forget this! Thank you, thank you!"
@@ -566,13 +566,13 @@ msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_RAUBAHN_100_070:1"
 msgid "I've also spoken with several people who witnessed the moment of the transformation, though the ordeal has understandably left them rather shaken."
 msgstr "Я ещё поговорил с несколькими свидетелями превращения. Понимаю, что случившееся их сильно потрясло."
 
-# aeria-name-cases: 641b7fde29a5 first=nom
 #. ja: よお、<split " " 1><string $gs1></split>。<br>グリダニアで会ったとき以来だな。
 #. de: Schön, dich zu sehen, <split " " 1><string $gs1></split>. Seit unserem letzten Treffen in Gridania ist ja einiges geschehen.
 #. fr: Salut, <split " " 1><string $gs1></split>. On ne s'était pas revus depuis Gridania, non<nbsp>?
 #. speaker: ARENVALD
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 641b7fde29a5 first=nom
 msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_ARENVALD_000_071:1"
 msgid "I hear you've been through a fair few ordeals yourself, <split \" \" 1><string $gs1></split>."
 msgstr "Слышал, тебе и <if $gn4>самой<else>самому</if> немало пришлось пережить, <split \" \" 1><string $gs1></split>."
@@ -885,13 +885,13 @@ msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_RAUBAHN_000_105:1"
 msgid "Therefore, I pledge the Silver Griffins my unconditional support. Together, we will prevail."
 msgstr "Поэтому я обещаю «Серебряным грифонам» полную поддержку. Вместе мы победим."
 
-# aeria-name-cases: 8b2d7f5785b2 first=nom
 #. ja: そして解放者たる<split " " 1><string $gs1></split>も合流し、<br>アラミゴの偽神獣に対抗するための役者は揃った。
 #. de: Jetzt fehlt nur noch <split " " 1><string $gs1></split> und unsere Gruppe ist vollständig.
 #. fr: Parfait. Avec votre soutien et celui <if $gn4>de la libératrice<else>du libérateur</if> d'Ala Mhigo, je dirais que nous sommes fin prêts à nous mettre au travail.
 #. speaker: RAUBAHN
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 8b2d7f5785b2 first=nom
 # aeria-terms: {"face":"2e1e6d8e4f76"}
 msgctxt "quest/041/AktKba201_04108:TEXT_AKTKBA201_04108_RAUBAHN_000_106:1"
 msgid "Now that we have <split \" \" 1><string $gs1></split> on hand to aid the troops, I believe we are ready to face any beasts we encounter."

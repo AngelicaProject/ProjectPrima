@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: <ui-color 508><ui-edge-color 509>特殊ルール： レベルアジャスト受注クラス・ジョブ制限</ui-edge-color></ui-color><br>※本クエストは受注時のクラスでのみ進行します。<br><br>ホーパーズ・ホールドのマネージングウェイは、調理設備の修理を頼みたいようだ。
@@ -58,8 +58,8 @@ msgstr "Поговорите с механиком-лопорритом в Ка�
 #. kind: objective
 #. macro: <if ($n4 == 9)><if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the Loporrit mechanic</if><else><if ($n4 == 10)><if … — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 9 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the Loporrit mechanic</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 1 < number parameter 2 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 1 $n5 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 5, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n5 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 1 $n5 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 1, row = number parameter 5, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n5 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 5, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <if ($n4 == 10)><if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the Loporrit mechanic</if><else><if ($n4 == 11)><if… — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 10 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 11)><if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the Loporrit mechanic</if><else><if ($n4 == 8)><if … — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 11 (condition: may be reworded, restructured, added, or dropped)
 #. macro: <if ($n4 == 8)><if ($n1 < $n2)>Synthesize <noun-en Item 1 $n5 1 1><else>Deliver <noun-en Item 2 $n5 1 1> to the Loporrit mechanic</if><else><if ($n4 == 12)><if … — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 8 (condition: may be reworded, restructured, added, or dropped)
@@ -100,13 +100,13 @@ msgctxt "quest/047/BanLop116_04702:TEXT_BANLOP116_04702_MANAGINGWAY_000_001:1"
 msgid "Unfortunately, his indispensable carrot chiller has broken down amidst the overwhelming demand, and many of us─myself included─wish for it to be repaired posthaste. The drop in productivity the workshop suffers in its absence is not to be borne."
 msgstr "К сожалению, из-за наплыва желающих сломалась незаменимая морковочная морозилка. Многие, и я в их числе, мечтают поскорее её починить. Без неё мастерская работает куда медленнее, и терпеть это уже невозможно."
 
-# aeria-name-cases: e9f0da581e55 first=nom
 #. ja: <split " " 1><string $gs1></split>さま、申し訳ありません……！<br>以前修理をお手伝いいただいたキャロットフリーザーが、<br>また壊れてしまったというのです。
 #. de: Erinnerst du dich an unseren Karottenfroster, <split " " 1><string $gs1></split>? Genau. Das Ding, das schon einmal den Geist aufgegeben hat. Es ist schon wieder hinüber. Ein ganz schlauer Loporrit hat seinen Kochlöffel reinfallen lassen, und die ganze Maschine hat sich verabschiedet.
 #. fr: <split " " 1><string $gs1></split><nbsp>! Je vais à nouveau avoir besoin de vos talents de <if $gn4>réparatrice<else>réparateur</if> de congélateur pour remettre nos carottes au frais<nbsp>!
 #. speaker: MANAGINGWAY
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: e9f0da581e55 first=nom
 msgctxt "quest/047/BanLop116_04702:TEXT_BANLOP116_04702_MANAGINGWAY_000_002:1"
 msgid "<split \" \" 1><string $gs1></split>, have you heard? Oh, it's just awful─the carrot chiller you helped to repair has broken down again!"
 msgstr "<split \" \" 1><string $gs1></split>, вы слышали? Беда — морковочная морозилка, которую вы помогли починить, снова сломалась!"
@@ -269,13 +269,13 @@ msgctxt "quest/047/BanLop116_04702:TEXT_BANLOP116_04702_LOPORRIT04702_000_033:1"
 msgid "Fret not, I shall see to the carrot chiller's repairs. You need but return to Managingway and let them know it shall soon be in working order!"
 msgstr "Не волнуйтесь, я сам починю морковочную морозилку. Возвращайтесь к Мэниджингвею и скажите, что скоро она снова заработает!"
 
-# aeria-name-cases: 4fa090988439 first=nom
 #. ja: 修理のお手伝い、ありがとうございます！<br>あなたのおかげで、思いのほか早く直りそうですね。
 #. de: Danke wie immer für deine Hilfe. Das sollte uns der Problemlösung um einiges näher bringen.
 #. fr: Merci pour votre aide, <split " " 1><string $gs1></split><nbsp>! Je suis rassuré de savoir que la station de cuisine va pouvoir continuer à tourner à plein régime.
 #. speaker: MANAGINGWAY
 #. macro: <split " " 1><string $gs1></split> — the first name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 4fa090988439 first=nom
 msgctxt "quest/047/BanLop116_04702:TEXT_BANLOP116_04702_MANAGINGWAY_000_040:1"
 msgid "Oh, that's wonderful news, <split \" \" 1><string $gs1></split>. It sounds like the machine will be ready much sooner than we'd anticipated. I cannot thank you enough."
 msgstr "Какие отличные новости, <split \" \" 1><string $gs1></split>! Похоже, морозилка заработает куда скорее, чем мы ожидали. Не знаю, как вас благодарить."

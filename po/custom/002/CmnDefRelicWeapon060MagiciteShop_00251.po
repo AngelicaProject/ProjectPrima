@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: フフ……わかっていますよ。<br>さぁ、どの武器の「マハトマ」が欲しいのですか？<br>対価があれば、お譲りいたしましょう。
@@ -43,13 +43,13 @@ msgstr "Отмена"
 #. de: Ein <sheet Relic6Magicite $n1 0> (für <if ($n4 == 9491)><sheet Item 9491 9> und <sheet Item 9500 9><else><noun-de Item 2 $n4 1 4 1></if>) gegen <num $n3> <noun-de Item 5 $n2 2 4 1> eintauschen?
 #. fr: Échanger <kilo $n3 "<nbsp>"> <noun-fr Item 12 $n2 2 1> contre une <lower><sheet Relic6Magicite $n1 0></lower> pour <if ($n4 == 9491)><noun-fr Item 12 9491 1 1> et <noun-fr Item 12 9500 1 1><else><noun-fr Item 2 $n4 1 1></if><nbsp>?
 #. macro: <kilo $n3 ","> — a number with a thousands separator; value = number parameter 3, separator = , (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n2 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 2, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <sheet Relic6Magicite $n1 0> — a value from a game data sheet, such as a name; sheet = Relic6Magicite, row = number parameter 1, column = 0 (game data: keep it; it may move or repeat)
 #. macro: <if ($n4 == 9491)><noun-en Item 3 9491 1 1> and <noun-en Item 3 9500 1 1><else><capitalize><noun-en Item 3 $n4 1 1></capitalize></if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = number parameter 4 == 9491 (condition: may be reworded, restructured, added, or dropped)
-#. macro: <noun-en Item 3 9491 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 9491, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 3 9500 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 9500, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 9491 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 9491, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 9500 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = 9500, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <capitalize><noun-en Item 3 $n4 1 1></capitalize> — the content with its first letter in upper case (letter case: game data inside it, such as a name the game stores in lower case, shows in this case only through it, so keep a case transform around game data, with <capitalize> in place of <title-case> where your language capitalizes only the first word; around text you write it may be dropped)
-#. macro: <noun-en Item 3 $n4 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 4, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n4 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 4, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/002/CmnDefRelicWeapon060MagiciteShop_00251:TEXT_CMNDEFRELICWEAPON060MAGICITESHOP_00251_YESNO_MESSAGE:1"
 msgid "Trade <kilo $n3 \",\"> <noun-en Item 3 $n2 2 1> for <sheet Relic6Magicite $n1 0> (<if ($n4 == 9491)><noun-en Item 3 9491 1 1> and <noun-en Item 3 9500 1 1><else><capitalize><noun-en Item 3 $n4 1 1></capitalize></if>)?"
 msgstr "Обменять <kilo $n3 \",\"> <noun-en Item 3 $n2 2 1> на <sheet Relic6Magicite $n1 0> (<if ($n4 == 9491)><noun-en Item 3 9491 1 1> и <noun-en Item 3 9500 1 1><else><capitalize><noun-en Item 3 $n4 1 1></capitalize></if>)?"
@@ -134,15 +134,15 @@ msgstr "Экскалибур и Щит Эгиды неразлучны. Боюс
 #. ja: 「マハトマ」を交換したい場合は、<br>片手剣と盾の「ゾディアックウェポン」を所持した状態で、<br>「レモン」に話しかけましょう。
 #. de: Rüste dich mit Schwert und Schild aus und sprich dann erneut mit Remon, um das Mahatma zu erwerben.
 #. fr: Pour acquérir des mahatma, adressez-vous à Remon équipé<if $gn4>e</if> d'Excalibur et d'Aegis.
-# aeria-terms: {"Excalibur":"0edd3d795287","Remon":"1969f0aceb16","Shield":"95b89e1c4b27"}
+# aeria-terms: {"Armoury Chest":"b1749dcfec83","Excalibur":"0edd3d795287","Remon":"1969f0aceb16","Shield":"95b89e1c4b27"}
 msgctxt "custom/002/CmnDefRelicWeapon060MagiciteShop_00251:TEXT_CMNDEFRELICWEAPON060MAGICITESHOP_00251_SYSTEM_000_040:1"
 msgid "In order to purchase mahatma, speak to Remon with both Excalibur and the Aegis Shield equipped, in your Armoury Chest, or in your inventory."
-msgstr "Чтобы купить махатму, поговори с Ремоном, когда Экскалибур и Щит Эгиды будут экипированы, лежать в арсенале или в инвентаре."
+msgstr "Чтобы купить махатму, поговори с Ремоном, когда Экскалибур и Щит Эгиды будут экипированы, лежать в Арсенале или в инвентаре."
 
 #. ja: 「<sheet Item $n1 0>」が足りないじゃないですか！<br>ボクが何のために、取引に応じていると思っているのですか！？
 #. de: Hm, du hast leider nicht genug <noun-de Item 5 $n1 2 1 1> ... Einen Rabatt kann ich dir leider nicht anbieten, da könnte ja jeder kommen. Sieh doch später noch mal vorbei.
 #. fr: Vous croyez que je travaille pour la gloire des Douze, peut-être<nbsp>? Eh bien, vous vous trompez<nbsp>! Revenez me voir quand vous aurez plus <noun-fr Item 8 $n1 2 1><nbsp>!
-#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 3 $n1 2 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 3, row = number parameter 1, count = 2, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/002/CmnDefRelicWeapon060MagiciteShop_00251:TEXT_CMNDEFRELICWEAPON060MAGICITESHOP_00251_REMON_000_050:1"
 msgid "You do not have nearly enough <noun-en Item 3 $n1 2 1>. Are you trying to cheat me!?"
 msgstr "У тебя же даже близко нет нужного количества <noun-en Item 3 $n1 2 1>! Ты что, меня обмануть пытаешься?!"

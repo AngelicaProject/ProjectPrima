@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: 絶霊化した「古の武器」の「魂の定着」を終えたか？<br>さぁ、私に見せてみるがよい。
@@ -39,7 +39,7 @@ msgstr "Назад"
 #. ja: 「<sheet Item $n1 0>」を強化しますか？
 #. de: <capitalize><noun-de Item 2 $n1 1 4 1></capitalize> verstärken?
 #. fr: Voulez-vous renforcer <noun-fr Item 2 $n1 1 1><nbsp>?
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/002/CmnDefRelicWeapon040Trade_00208:TEXT_CMNDEFRELICWEAPON040TRADE_00208_YESNO_MESSAGE:1"
 msgid "Have <noun-en Item 2 $n1 1 1> enhanced?"
 msgstr "Улучшить <noun-en Item 3 $n1 1 1>?"
@@ -68,10 +68,10 @@ msgstr "Ну же, дай мне оружие, иначе я ничего не �
 #. ja: 「<sheet Item $n1 0>」の強化をするには、<br>装備を外して「アーマリーチェスト」か「所持品」に収納し、<br>ジャルザーンに話しかける必要があります。
 #. de: Um <noun-de Item 2 $n1 1 4 1> zu verstärken, musst du den Gegenstand ablegen und entweder in deinem Arsenal oder Inventar verstauen. Sprich dann erneut mit Jalzahn.
 #. fr: <capitalize><noun-fr Item 2 $n1 1 1></capitalize> doit se trouver dans l'inventaire ou dans l'arsenal au moment où vous parlez à Jalzahn.
-# aeria-terms: {"Jalzahn":"097577f7abd3"}
+# aeria-terms: {"Armoury Chest":"b1749dcfec83","Jalzahn":"097577f7abd3"}
 msgctxt "custom/002/CmnDefRelicWeapon040Trade_00208:TEXT_CMNDEFRELICWEAPON040TRADE_00208_SYSTEM_000_031:1"
 msgid "Please ensure that the relic you wish to enhance is placed in your Armoury Chest or inventory before speaking with Jalzahn."
-msgstr "Перед тем как заговорить с Джалзаном, уберите реликвию, которую хотите улучшить, в оружейный сундук или инвентарь."
+msgstr "Перед тем как заговорить с Джалзаном, уберите реликвию, которую хотите улучшить, в Арсенал или инвентарь."
 
 #. ja: 「<sheet Item $n1 0>」は絶霊化されておらぬようだ。<br>「古の武器」の絶霊化をしたければ、そう言いたまえ。
 #. de: Nanu? <capitalize><noun-de Item 3 $n1 1 1 1></capitalize> ist ja noch nicht einmal mit Äther<shy>lasur beschichtet. Wenn ich das für dich über<shy>nehmen soll, dann sag es mir einfach.
@@ -83,7 +83,7 @@ msgstr "Хм, похоже, на этой реликвии нет душевно
 #. ja: 「<sheet Item $n1 0>」が絶霊化されていません。<br>ジャルザーンに話しかけ、<br>『「古の武器・ノウス」の絶霊化』を選択しましょう。
 #. de: <capitalize><noun-de Item 2 $n1 1 1 1></capitalize> wurde noch nicht mit Äther<shy>lasur beschichtet. Sprich Jalzahn erneut an und bitte ihn, die Beschichtung für dich vorzunehmen.
 #. fr: Pour renforcer une arme antique novus, il est d'abord nécessaire d'effectuer un scellage éthéréen. Pour ce faire, adressez-vous à Jalzahn et choisissez l'option “Effectuer un scellage éthéréen” dans le menu.
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 #. macro: <ui-color 500> — text color from the UIColor sheet; </ui-color> restores the previous color; color = 500 (formatting: may be added, dropped, or moved; close what you open, as the source does)
 #. macro: <ui-edge-color 501> — text outline color from the UIColor sheet; </ui-edge-color> restores the previous color; color = 501 (formatting: may be added, dropped, or moved; close what you open, as the source does)
 #. macro: </ui-edge-color> — end of: text outline color from the UIColor sheet; </ui-edge-color> restores the previous color (formatting: may be added, dropped, or moved; close what you open, as the source does)
@@ -134,7 +134,7 @@ msgstr "Мы ведь уже улучшили именно эту реликви
 #. ja: すでに「<sheet Item $n1 0>」を所持しています。
 #. de: Du besitzt bereits <noun-de Item 1 $n1 1 4 1>.
 #. fr: Vous possédez déjà <noun-fr Item 2 $n1 1 1>.
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "custom/002/CmnDefRelicWeapon040Trade_00208:TEXT_CMNDEFRELICWEAPON040TRADE_00208_SYSTEM_000_060:1"
 msgid "You already possess <noun-en Item 2 $n1 1 1>."
 msgstr "У вас уже есть <noun-en Item 3 $n1 1 1>."

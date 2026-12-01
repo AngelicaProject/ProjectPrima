@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"X-Game-Version: 2026.11.03.0000.0000\n"
+"X-Game-Version: 2026.11.25.0000.0000\n"
 "X-Source-Language: en\n"
 
 #. ja: <ui-color 502><ui-edge-color 503>特殊ルール： クラス・ジョブ固定</ui-edge-color></ui-color><br>アルキミヤ製薬堂のマンダヴィル家の職人は、製作の準備を整えているようだ。
@@ -111,8 +111,8 @@ msgstr "Когда будете готовы принять задание, сн
 #. de: Du hast <noun-de Item 2 $n1 1 4 1> und <noun-de Item 2 $n2 1 4 1> bereits erlangt. Wechsle zu einem anderen Job und sprich erneut mit dem Handwerker der Mandervilles.
 #. fr: Vous possédez déjà <noun-fr Item 2 $n1 1 1> et <noun-fr Item 2 $n2 1 1>. Sélectionnez un autre job et reparlez à l'artisan des Manderville.
 #. speaker: SYSTEM
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"House Manderville artisan":"276e903cb001","job":"a9421a81ecaa"}
 msgctxt "quest/046/ChrHdy151_04653:TEXT_CHRHDY151_04653_SYSTEM_130_000:1"
 msgid "You have already received <noun-en Item 2 $n1 1 1> and <noun-en Item 2 $n2 1 1>. Please change to a different job and speak with the House Manderville artisan again."
@@ -122,13 +122,12 @@ msgstr "Вы уже получили <noun-en Item 3 $n1 1 1> и <noun-en Item 3
 #. de: Du hast <noun-de Item 2 $n1 1 4 1> bereits erlangt. Wechsle zu einem anderen Job und sprich erneut mit dem Handwerker der Mandervilles.
 #. fr: Vous possédez déjà <noun-fr Item 2 $n1 1 1>. Sélectionnez un autre job et reparlez à l'artisan des Manderville.
 #. speaker: SYSTEM
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 # aeria-terms: {"House Manderville artisan":"276e903cb001","job":"a9421a81ecaa"}
 msgctxt "quest/046/ChrHdy151_04653:TEXT_CHRHDY151_04653_SYSTEM_140_000:1"
 msgid "You have already received <noun-en Item 2 $n1 1 1>. Please change to a different job and speak with the House Manderville artisan again."
 msgstr "Вы уже получили <noun-en Item 3 $n1 1 1>. Выберите другую профессию и снова поговорите с Ремесленником Дома Мандервиль."
 
-# aeria-name-cases: 4d1b3da997ad family=nom
 #. ja: マンダヴィルウェポンの製作ですね！<br>お待ちしていました、準備はできています。<br>その……「<sheet Item 38420 0>」以外は。
 #. de: Seid gegrüßt, <if $gn4>Frau<else>Herr</if> <split " " 2><string $gs1></split>! Ich stehe bereit, um Euch jede gewünschte Art von Manderville-Waffe anzufertigen.
 #. fr: Ravi de vous revoir, <if $gn4>Dame<else>Messire</if> <split " " 2><string $gs1></split>. Vous souhaitez fabriquer une nouvelle arme des Manderville, n'est-ce pas<nbsp>? Tout est prêt, il ne nous manque plus que <noun-fr Item 2 38420 2 1>.
@@ -136,6 +135,7 @@ msgstr "Вы уже получили <noun-en Item 3 $n1 1 1>. Выберите 
 #. macro: <if $gn4>Mistress<else>Master</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 4 (1 when the player character is female, 0 when male) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <split " " 2><string $gs1></split> — the last name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: 4d1b3da997ad family=nom
 msgctxt "quest/046/ChrHdy151_04653:TEXT_CHRHDY151_04653_CRAFTER04653_000_000:1"
 msgid "Greetings and salutations, <if $gn4>Mistress<else>Master</if> <split \" \" 2><string $gs1></split>! I stand willing and able to aid you in the creation of any Manderville weaponry you may desire."
 msgstr "Приветствую вас, <if $gn4>госпожа<else>господин</if> <split \" \" 2><string $gs1></split>! Я готов помочь вам изготовить любое оружие Мандервилей, какое пожелаете."
@@ -178,7 +178,6 @@ msgctxt "quest/046/ChrHdy151_04653:TEXT_CHRHDY151_04653_SYSTEM_160_001:1"
 msgid "Chunks of manderium meteorite can be obtained from Jubrunnah at the aetheryte plaza in Radz<hyphen>at<hyphen>Han."
 msgstr "Куски мандериевого метеорита можно получить у Джубрунны на площади эфирита в Радз-ат-Хане."
 
-# aeria-name-cases: ad3c0bdd935f family=nom
 #. ja: 「<sheet Item 38420 0>」は集まりましたか？
 #. de: Habt Ihr etwas für mich, <if $gn4>Frau<else>Herr</if> <split " " 2><string $gs1></split>?
 #. fr: Vous avez obtenu ce que je vous ai demandé, <if $gn4>Dame<else>Messire</if> <split " " 2><string $gs1></split><nbsp>?
@@ -186,6 +185,7 @@ msgstr "Куски мандериевого метеорита можно пол
 #. macro: <if $gn4>Mistress<else>Master</if> — shows the first branch when the condition holds, otherwise the branch after <else>; condition = global number 4 (1 when the player character is female, 0 when male) (condition: may be reworded, restructured, added, or dropped)
 #. macro: <split " " 2><string $gs1></split> — the last name of the player character (game data: keep it; it may move or repeat)
 #. macro: <string $gs1> — a text value passed to the string; value = global text 1 (the name of the player character) (game data: keep it; it may move or repeat)
+# aeria-name-cases: ad3c0bdd935f family=nom
 msgctxt "quest/046/ChrHdy151_04653:TEXT_CHRHDY151_04653_CRAFTER04653_000_0010:1"
 msgid "You have something for me, <if $gn4>Mistress<else>Master</if> <split \" \" 2><string $gs1></split>?"
 msgstr "Вы принесли то, что мне нужно, <if $gn4>госпожа<else>господин</if> <split \" \" 2><string $gs1></split>?"
@@ -211,8 +211,8 @@ msgstr "Ещё один шедевр!"
 #. de: <capitalize><noun-de Item 2 $n1 1 1 1></capitalize> und <noun-de Item 2 $n2 1 1 1>!
 #. fr: <capitalize><noun-fr Item 1 $n1 1 1></capitalize> et <noun-fr Item 1 $n2 1 1> pour toi<nbsp>!
 #. speaker: GEROLT
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
-#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n2 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 2, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "quest/046/ChrHdy151_04653:TEXT_CHRHDY151_04653_GEROLT_000_013:1"
 msgid "Yer now the proud owner o' <noun-en Item 2 $n1 1 1> an' <noun-en Item 2 $n2 1 1>!"
 msgstr "Теперь ты — <if $gn4>счастливая обладательница<else>счастливый обладатель</if> <noun-en Item 3 $n1 1 1> да <noun-en Item 3 $n2 1 1>!"
@@ -221,7 +221,7 @@ msgstr "Теперь ты — <if $gn4>счастливая обладатель
 #. de: <capitalize><noun-de Item 2 $n1 1 1 1></capitalize>!
 #. fr: <capitalize><noun-fr Item 1 $n1 1 1></capitalize> pour toi<nbsp>!
 #. speaker: GEROLT
-#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1 (game data: keep it; it may move or repeat)
+#. macro: <noun-en Item 2 $n1 1 1> — an English noun from a game data sheet, with article and number; sheet = Item, form = 2, row = number parameter 1, count = 1, case = 1; the article mode may change among 1 = a/an, 2 = the, and 3 = no article; use 3 in languages without articles, keeping every other argument (game data: keep it; it may move or repeat)
 msgctxt "quest/046/ChrHdy151_04653:TEXT_CHRHDY151_04653_GEROLT_000_014:1"
 msgid "Yer now the proud owner o' <noun-en Item 2 $n1 1 1>!"
 msgstr "Теперь ты — <if $gn4>счастливая обладательница<else>счастливый обладатель</if> <noun-en Item 3 $n1 1 1>!"
